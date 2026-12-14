@@ -68,7 +68,14 @@ for (const article of articles) {
   assert.equal(schema.url, canonical); assert.equal(schema['@id'], `${canonical}#article`);
   assert.equal(schema.headline, article.seo.h1);
   assert.equal(schema.description, article.seo.metaDescription);
-  assert.equal(schema.dateModified, article.editorial?.updatedAt);
+  // Every article states when it was published and last changed, in the markup and on the page.
+  const published = article.schema?.article?.datePublished;
+  assert(/^\d{4}-\d{2}-\d{2}/.test(published || ''), `${label}: missing publish date`);
+  assert.equal(schema.datePublished, published, `${label}: publish date mismatch`);
+  assert.equal(schema.dateModified, article.editorial?.updatedAt || article.schema?.article?.dateModified || published, `${label}: modified date mismatch`);
+  assert(html.includes(`<time dateTime="${published}"`) || html.includes(`<time datetime="${published}"`), `${label}: publish date not visible`);
+  // Every article leads to both stores with tracked links.
+  for (const store of ['ios', 'android']) assert(html.includes(`data-store="${store}" data-placement="blog-top"`), `${label}: missing ${store} store link under the heading`);
   assert(schemas.some(item => item['@type'] === 'BreadcrumbList'), `${label}: missing breadcrumbs`);
 }
 const journal = await readFile('dist/blog.html', 'utf8');

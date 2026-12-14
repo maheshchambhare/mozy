@@ -45,7 +45,7 @@ export function FinalCta({
 }: FinalCtaProps = {}) {
   const root = useRef<HTMLElement>(null);
   useScene(root, setupFinal);
-  const { monthlyUsd, yearlyUsd } = PRODUCT_FACTS.platforms.ios.pricing;
+  const { monthlyUsd, yearlyUsd, trialDays } = PRODUCT_FACTS.platforms.ios.pricing;
   return (
     <section className="st-final" id="get" aria-labelledby="final-title" ref={root}>
       <span id="download" className="st-anchor" />
@@ -61,7 +61,7 @@ export function FinalCta({
             <p><strong>On a laptop?</strong> Scan to get Mozy on your phone.</p>
           </div>
         </div>
-        {showPrice ? <p className="st-final-price">Free download. iPhone: Mozy Premium, {usd(monthlyUsd)} a month or {usd(yearlyUsd)} a year (US). Android: in-app purchases.</p> : null}
+        {showPrice ? <p className="st-final-price">Free download. Mozy Pro is a subscription with a {trialDays}-day free trial. iPhone: {usd(monthlyUsd)} a month or {usd(yearlyUsd)} a year (US). Android: a free plan for up to 3 apps, or Mozy Pro.</p> : null}
         {/* Hash targets live on the home page, so they stay plain anchors; routes use the client router. */}
         {link.href.includes('#')
           ? <a href={link.href} className="st-final-link">{link.label} <ArrowUpRight size={14} /></a>

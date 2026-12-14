@@ -13,3 +13,19 @@
 .reader-section .reader-sublist > li { padding-left: 0; }
 .reader-section code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: #eef1e6; border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
 .reader-faq details ul, .reader-faq details ol { font-size: 15px; margin-bottom: 20px; }
+
+/* Store call-to-action blocks on articles: a compact strip under the heading and the badges in the closing block. */
+.reader-heading .reader-get { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 16px; max-width: 820px; margin-top: 28px; padding: 16px 20px; background: #f0f2e8; border: 1px solid #dce1d2; border-radius: 20px; }
+.reader-get > img { border-radius: 12px; }
+.reader-heading .reader-get > p { font-size: 14px; line-height: 1.6; margin: 0; max-width: none; }
+.reader-badges { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.reader-badges a { display: block; border-radius: 10px; }
+.reader-badges img { display: block; width: auto; height: 44px; }
+.reader-download .reader-badges img { height: 52px; }
+.reader-download .reader-download-more { font-size: 13px; margin: 18px 0 0; }
+.reader-meta { flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .reader-heading .reader-get { grid-template-columns: 40px minmax(0, 1fr); padding: 14px 16px; }
+  .reader-get > img { width: 40px; height: 40px; }
+  .reader-get .reader-badges { grid-column: 1 / -1; }
+}

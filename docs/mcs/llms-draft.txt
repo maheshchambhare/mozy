@@ -5,23 +5,24 @@
 Mozy is made by mcrudra.com (founder: Mahesh Chambhare). It runs on iOS 16.4+ (iPhone), Android 8.0+.
 
 <!-- REVIEW before publishing: reword the pricing line from MCX's verified facts, then delete this comment. -->
-Pricing: iOS (US): free download; Monthly Premium $4.99, Yearly Premium $29.99; an active subscription is required for app features. Android (US): free with in-app purchases ($4.99-$34.99 per item). The website says free/freemium, which conflicts with iOS.
+Pricing: Free download on both stores, with Mozy Pro as a subscription (monthly or yearly) and a 7-day free trial on iOS and Android (owner-confirmed 2026-11-04; Google Play's listing states the trial, the App Store text does not). iOS (US): Mozy Pro is required for features; $4.99 a month or $29.99 a year. Android: a free plan that locks up to 3 apps; Mozy Pro locks every app and adds every world, every buddy character, 2x Momentum and the weekly Freedom Pass; Google Play lists in-app purchases at $4.99 to $34.99 per item (US). The Android Pro plan prices are not named on the listing.
 
 ## Get Mozy
 
 - [App Store](https://apps.apple.com/us/app/mozy-walk-to-earn-screen-time/id6792097497): Mozy: Walk to Earn Screen Time
-- [Google Play](https://play.google.com/store/apps/details?id=com.moxstudio.mozy): Mozy: Walk to Unlock Apps
+- [Google Play](https://play.google.com/store/apps/details?id=com.moxstudio.mozy): Mozy: Walk Off Doomscrolling
 
 ## Pages
 
-- [MOZY: Walk to Earn Screen Time | App Blocker for Android & iPhone](https://mozy.mcrudra.com/): MOZY turns walking into screen time. Block distracting apps, earn minutes with your steps, and build more intentional phone habits on Android and iPhone.
-- [The MOZY Journal | Screen Time, Walking & Digital Habits](https://mozy.mcrudra.com/blog): Explore the MOZY journal: practical perspectives on screen time, walking, sleep, and more intentional digital habits.
-- [Pricing | MOZY](https://mozy.mcrudra.com/pricing): MOZY pricing on iPhone and Android: a free download on both stores, Mozy Premium at $4.99 a month or $29.99 a year on iPhone (US), and in-app purchases on Android.
-- [Privacy Policy | MOZY](https://mozy.mcrudra.com/privacy): How Mozy handles your data: no account, your steps and screen time stay on your phone, and anonymous analytics are used only to improve the app and website.
+- [Mozy: Walk to Unlock Apps & Earn Screen Time | iPhone, Android](https://mozy.mcrudra.com/): Mozy is an app blocker you unlock by walking. Every 100 steps earns 3 minutes on Instagram, TikTok or any app you pick. iPhone and Android, 7-day free trial.
+- [Mozy Journal: App Blockers, Screen Time and Walking](https://mozy.mcrudra.com/blog): Guides from the maker of Mozy: how to block apps on iPhone and Android, walk-to-unlock apps compared, and ways to cut screen time.
+- [Mozy Pricing: Free Trial, Mozy Pro and the Free Plan](https://mozy.mcrudra.com/pricing): Mozy pricing: a free download with a 7-day free trial of Mozy Pro. iPhone: $4.99 a month or $29.99 a year (US). Android: a free plan for up to 3 apps.
+- [Privacy Policy | Mozy](https://mozy.mcrudra.com/privacy): How Mozy handles your data: no account, your steps and screen time stay on your phone, and anonymous analytics are used only to improve the app and website.
 
 ## Articles
 
 - [Variable Reward Schedules: Dopamine and Infinite Scroll | Mozy](https://mozy.mcrudra.com/blog/algorithmic-variable-reward-schedules-infinite-scroll-dopamine): Why can't you stop scrolling? Unpack B.F. Skinner's variable reward schedules, mesolimbic dopamine hijacking, and break the loop with Mozy.
+- [Apps to Stop Doomscrolling: 6 Kinds and How to Pick One](https://mozy.mcrudra.com/blog/app-to-stop-doomscrolling): Apps stop doomscrolling in six ways: a timer, a pause, a physical key, push-ups, touching grass, or a walk. See examples of each and how to choose.
 - [The Attention Economy: How Big Tech Profits from Your Distraction | Mozy](https://mozy.mcrudra.com/blog/attention-economy-explained): Your attention is the product. Social media platforms are designed to harvest it. Here is how the attention economy works, why it is making you scroll, and how Mozy breaks the loop.
 - [Revenge Bedtime Procrastination: Sleep vs Late Scrolling | Mozy](https://mozy.mcrudra.com/blog/bedtime-revenge-procrastination-limbic-prefrontal-exhaustion): Can't stop scrolling in bed? Understand limbic exhaustion and autonomy compensation, and put late-night feeds behind a walk with Mozy.
 - [Breathwork & the Vagus Nerve: Stopping Screen Compulsion | Mozy](https://mozy.mcrudra.com/blog/breathwork-interventions-vagus-nerve-digital-compulsion): Stop compulsive screen checking with breathwork. Discover how the vagus nerve and physiological sighs calm digital urge spikes, and where Mozy fits in.
@@ -30,6 +31,7 @@ Pricing: iOS (US): free download; Monthly Premium $4.99, Yearly Premium $29.99; 
 - [The Infinite Scroll Trap: Why Your Brain Cannot Stop | Doomscrolling Help](https://mozy.mcrudra.com/blog/doomscrolling-addiction-help): Discover the neuroscience behind infinite scroll addiction. Learn why doomscrolling hijacks your dopamine system and 7 science-backed strategies to break free.
 - [Dopamine Baseline vs Phasic Spikes: Screen Burnout Fix | Mozy](https://mozy.mcrudra.com/blog/dopamine-depletion-vs-tonic-baseline-screen-fatigue): Why does real life feel boring after scrolling? Learn how constant phasic spikes crash your tonic dopamine baseline, and put those feeds behind a walk with Mozy.
 - [How to Do a Phone Dopamine Detox: A 30-Day Guide | Mozy](https://mozy.mcrudra.com/blog/dopamine-detox): Reclaim your focus and reset your brain. Here is a realistic 30-day dopamine detox blueprint for your phone, backed by science and enforced by Mozy.
+- [Apps That Lock Your Phone Until You Exercise: Push-Ups or Steps](https://mozy.mcrudra.com/blog/exercise-to-unlock-apps): Some apps lock Instagram or TikTok until you do push-ups, walk, or touch grass. Compare the three kinds, with the rule on each app's store listing.
 - [Dark Patterns & Frictionless UI: Dismantling Screen Traps | Mozy](https://mozy.mcrudra.com/blog/frictionless-ui-dark-patterns-bottomless-feeds): Infinite scroll, autoplay, and pull-to-refresh are dark UX patterns engineered to enslave attention. Learn how to add friction back, with help from Mozy.
 - [How to Reduce Screen Time on Android: 10 Proven Methods (2026)](https://mozy.mcrudra.com/blog/how-to-reduce-screen-time-android): Go beyond Android's built-in Digital Wellbeing. 10 proven methods to reduce screen time, including app-based solutions, behavioral tricks, and movement rewards.
 - [How to Stop Checking Your Phone Every 5 Minutes (9-Step Protocol)](https://mozy.mcrudra.com/blog/how-to-stop-checking-phone): Most people check their phones dozens of times a day. Learn a 9-step behavioral protocol to break the compulsive phone-checking cycle for good.
@@ -47,6 +49,8 @@ Pricing: iOS (US): free download; Monthly Premium $4.99, Yearly Premium $29.99; 
 - [Scroll Addiction Test: Are You Addicted to Infinite Scroll? (12 Questions)](https://mozy.mcrudra.com/blog/scroll-addiction-test): Take this 12-question scroll addiction test. Based on behavioral psychology research, discover if infinite scroll design has trapped you in compulsive scrolling patterns.
 - [Block Shorts & Reels: Stopping Micro-Content Decay | Mozy](https://mozy.mcrudra.com/blog/short-form-video-brain-atrophy-micro-content-cognitive-decay): Losing your attention span to TikTok, Reels, and Shorts? Discover the neurology of micro-content cognitive decay and put those apps behind a walk with Mozy.
 - [Somatic Friction vs Binary App Blockers: Habit Loops | Mozy](https://mozy.mcrudra.com/blog/somatic-friction-vs-binary-app-blockers-habit-loops): Why do traditional app blockers get uninstalled in days? Discover the power of somatic friction to rewire habit loops and regain screen control with Mozy.
+- [Step Blocker Apps for Android: Lock Apps Until You Walk](https://mozy.mcrudra.com/blog/step-blocker-app-android): A step blocker locks Instagram, TikTok or any Android app until you walk. See how Mozy works on Android, what its free plan locks, and 9 other apps.
 - [How to Limit TikTok Screen Time on Android in 2026 | Mozy](https://mozy.mcrudra.com/blog/tiktok-screen-time-limit-android): TikTok's built-in screen time controls are easy to get past. Here is how to set a stricter daily TikTok limit on Android with Mozy, using minutes you earn by walking.
-- [Walk to Earn Screen Time: How Movement-Based Rewards Change Habits](https://mozy.mcrudra.com/blog/walk-to-earn-screen-time): Discover how walk-to-earn screen time apps like Mozy use behavioral psychology and dopamine redirection to build healthier phone habits.
+- [Walk to Earn Screen Time: How It Works and the Steps You Need](https://mozy.mcrudra.com/blog/walk-to-earn-screen-time): Earn screen time by walking: an app locks the apps you pick, and your steps buy minutes. In Mozy, 100 steps earn 3 minutes. Setup for iPhone and Android.
+- [Walk to Unlock Apps: iPhone and Android Apps Compared (2026)](https://mozy.mcrudra.com/blog/walk-to-unlock-apps): Apps that lock Instagram, TikTok or any app until you walk. See how 17 walk-to-unlock apps work on iPhone and Android, with each app's step rule.
 - [Why Your Phone Apps Are Designed to Be Addictive | Mozy](https://mozy.mcrudra.com/blog/why-apps-are-addictive): Your favorite apps are built on behavioral psychology to keep you hooked. Learn the science of variable rewards, the Fogg Behavior Model, and how Mozy breaks the loop.

@@ -1,6 +1,7 @@
 /**
  * MOZY Product Source of Truth Configuration
- * Store-facing facts come from the App Store and Google Play listings (checked October 10, 2026).
+ * Store-facing facts come from the App Store and Google Play listings (checked December 14, 2026) and from MCX,
+ * the studio's fact record. Update MCX first, then this file.
  * Anything not on a listing is marked `verified: false` and must stay off public pages
  * until it has been confirmed against the current build.
  */
@@ -11,6 +12,8 @@ export interface PlatformPricing {
   trialDays: number | null;
   /** Null when the listing doesn't say whether the features need a purchase. */
   subscriptionRequired: boolean | null;
+  /** What the free plan does, when there is one. */
+  freePlan?: string;
   monthlyUsd?: number;
   yearlyUsd?: number;
   inAppPurchaseRangeUsd?: [number, number];
@@ -49,12 +52,16 @@ export interface ProductFacts {
   supportEmail: string;
   developerName: string;
   pricesCheckedOn: string;
+  /** The default earning rate: `steps` steps earn `minutes` minutes. */
   stepExchangeRatio: {
-    stepsPerMinute: number;
+    steps: number;
+    minutes: number;
     isConfigurable: boolean;
     /** Platforms whose store listing states the ratio. */
     statedOn: ('ios' | 'android')[];
     description: string;
+    /** The harder pace a Mozy Pro subscriber can choose, as the App Store release notes state it. */
+    proPaceNote: string;
   };
   midnightReset: UnverifiedRule & {
     resetsAtMidnight: boolean;
@@ -87,12 +94,14 @@ export const PRODUCT_FACTS: ProductFacts = {
   siteUrl: 'https://mozy.mcrudra.com',
   supportEmail: 'hello@mcrudra.com',
   developerName: 'Mahesh Chambhare',
-  pricesCheckedOn: 'October 10, 2026',
+  pricesCheckedOn: 'December 14, 2026',
   stepExchangeRatio: {
-    stepsPerMinute: 34,
-    isConfigurable: false,
-    statedOn: ['ios'],
-    description: '34 steps earn 1 minute of screen time (stated on the App Store listing; confirm the Android build uses the same ratio).',
+    steps: 100,
+    minutes: 3,
+    isConfigurable: true,
+    statedOn: ['ios', 'android'],
+    description: 'Every 100 steps earn 3 minutes of screen time (stated on the App Store and Google Play listings).',
+    proPaceNote: 'With Mozy Pro you can set a harder pace, up to 100 steps a minute.',
   },
   midnightReset: {
     verified: false,
@@ -105,7 +114,7 @@ export const PRODUCT_FACTS: ProductFacts = {
     sessionDurationMinutes: 10,
     maxSessionsPerDay: 3,
     maxTotalMinutesPerDay: 30,
-    description: '3 emergency sessions of 10 minutes per day. Not on either store listing; confirm before showing publicly.',
+    description: 'Both listings state a 10-minute bypass (Google Play also says emergency time). The number of sessions per day is not on either listing; confirm before showing it publicly.',
   },
   platforms: {
     ios: {
@@ -115,7 +124,7 @@ export const PRODUCT_FACTS: ProductFacts = {
       minOs: 'iOS 16.4 or later',
       pricing: {
         downloadFree: true,
-        trialDays: null,
+        trialDays: 7,
         subscriptionRequired: true,
         monthlyUsd: 4.99,
         yearlyUsd: 29.99,
@@ -139,13 +148,14 @@ export const PRODUCT_FACTS: ProductFacts = {
     },
     android: {
       name: 'Android',
-      storeName: 'Mozy: Walk to Unlock Apps',
+      storeName: 'Mozy: Walk Off Doomscrolling',
       storeUrl: 'https://play.google.com/store/apps/details?id=com.moxstudio.mozy',
       minOs: 'Android 8.0 or later',
       pricing: {
         downloadFree: true,
-        trialDays: null,
-        subscriptionRequired: null,
+        trialDays: 7,
+        subscriptionRequired: false,
+        freePlan: 'The free plan locks up to 3 apps.',
         inAppPurchaseRangeUsd: [4.99, 34.99],
       },
       permissions: [

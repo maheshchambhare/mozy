@@ -132,7 +132,7 @@ export function Hero() {
         <div className="st-hero-copy">
           <p className="st-clock"><Moon size={16} /><span>2:17 AM</span><span aria-hidden="true">·</span><span>Walk to earn screen time</span></p>
           <h1 id="hero-title">Your phone now charges you <span className="st-hero-accent">in steps.<svg viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 40 2, 80 15, 120 8 S 200 3, 237 10" /></svg></span></h1>
-          <p className="st-hero-lede">Mozy locks the apps you pick, like Instagram, TikTok or YouTube, and unlocks them with minutes you earn by walking. Every 34 steps buys one minute.</p>
+          <p className="st-hero-lede">Mozy locks the apps you pick, like Instagram, TikTok or YouTube, and unlocks them with minutes you earn by walking. Every 100 steps earns 3 minutes.</p>
           <StoreBadges placement="LANDING-HERO" className="st-hero-badges" />
           <p className="st-hero-fine">iPhone · iOS 16.4+ <span aria-hidden="true">·</span> Android 8.0+ <span aria-hidden="true">·</span> No account needed</p>
         </div>

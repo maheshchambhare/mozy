@@ -18,12 +18,13 @@ type Icon = (props: { size?: number }) => ReactNode;
 const usd = (value: number) => `$${value.toFixed(2)}`;
 const { ios, android } = PRODUCT_FACTS.platforms;
 const { monthlyUsd, yearlyUsd } = ios.pricing as { monthlyUsd: number; yearlyUsd: number };
+const trialDays = ios.pricing.trialDays ?? 7;
 const [lowestUsd, highestUsd] = android.pricing.inAppPurchaseRangeUsd ?? [4.99, 34.99];
-const stepsPerMinute = PRODUCT_FACTS.stepExchangeRatio.stepsPerMinute;
+const { steps: rateSteps, minutes: rateMinutes, proPaceNote } = PRODUCT_FACTS.stepExchangeRatio;
 
 const features: [Icon, string, string, string][] = [
   [Lock, 'is-sky', 'Lock the apps you pick', 'Instagram, TikTok, YouTube, games or anything else.'],
-  [Footprints as Icon, 'is-sun', 'Walk to earn minutes', `On iPhone, ${stepsPerMinute} steps buy one minute of screen time.`],
+  [Footprints as Icon, 'is-sun', 'Walk to earn minutes', `Every ${rateSteps} steps earn ${rateMinutes} minutes of screen time. ${proPaceNote}`],
   [Clock, 'is-rose', 'Locks again at zero', 'Locked apps reopen while you have minutes, and lock again when they run out.'],
   [Heart, 'is-leaf', 'A companion that levels up', 'And worlds that unlock as you keep your streak.'],
   [Chart, 'is-sky', 'Analytics and widgets', 'Your steps and minutes at a glance, plus home-screen widgets.'],
@@ -39,7 +40,9 @@ const permissionIcons: Record<string, Icon> = {
 };
 
 const faqs: [string, string][] = [
-  ['How much does Mozy cost?', `Mozy is a free download on both stores. On iPhone, the features need Mozy Premium: ${usd(monthlyUsd)} a month or ${usd(yearlyUsd)} a year in the US. On Android, Mozy is a free download with in-app purchases from ${usd(lowestUsd)} to ${usd(highestUsd)} per item. Prices in other countries may differ.`],
+  ['How much does Mozy cost?', `Mozy is a free download on both stores, and Mozy Pro starts with a ${trialDays}-day free trial. On iPhone, the features need a Mozy Pro subscription: ${usd(monthlyUsd)} a month or ${usd(yearlyUsd)} a year in the US. On Android, the free plan locks up to 3 apps; Mozy Pro locks every app you choose, and Google Play lists in-app purchases from ${usd(lowestUsd)} to ${usd(highestUsd)} per item. Prices in other countries may differ.`],
+  ['Is there a free trial?', `Yes. Mozy Pro starts with a ${trialDays}-day free trial on iPhone and on Android. If you don’t cancel before the trial ends, the store charges the plan you picked.`],
+  ['What does the free plan on Android include?', 'The free plan locks up to 3 apps, and your steps earn minutes for them. Mozy Pro locks every app you choose and adds every world, every buddy character, 2× Momentum and a weekly Freedom Pass.'],
   ['How do I cancel a subscription?', 'On iPhone, open Settings, tap your name, then Subscriptions, and choose Mozy. On Android, open Google Play, tap your profile, then Payments & subscriptions, then Subscriptions. You keep access until the end of the period you’ve already paid for.'],
   ['Why does Mozy charge for the app?', 'Mozy is made by one indie developer. Charging for it keeps the app independent: there’s no account to create, no GPS tracking, no ads, and your data is never sold.'],
   ['Why is the price different in my country?', 'The prices on this page are the US prices. The App Store and Google Play show the price for your country, so yours may differ.'],
@@ -58,16 +61,17 @@ function Receipt() {
       </div>
       <dl className="st-pr-receipt-rows">
         <div><dt>Download<small>iPhone and Android</small></dt><dd>$0.00</dd></div>
-        <div><dt>Mozy Premium<small>iPhone, monthly</small></dt><dd>{usd(monthlyUsd)}</dd></div>
-        <div><dt>Mozy Premium<small>iPhone, yearly</small></dt><dd>{usd(yearlyUsd)}</dd></div>
+        <div><dt>Mozy Pro trial<small>{trialDays} days, iPhone and Android</small></dt><dd>$0.00</dd></div>
+        <div><dt>Mozy Pro<small>iPhone, monthly</small></dt><dd>{usd(monthlyUsd)}</dd></div>
+        <div><dt>Mozy Pro<small>iPhone, yearly</small></dt><dd>{usd(yearlyUsd)}</dd></div>
         <div><dt>In-app purchases<small>Android, per item</small></dt><dd>{usd(lowestUsd)}–{highestUsd.toFixed(2)}</dd></div>
       </dl>
       <p className="st-pr-receipt-cut"><span>Your other currency</span></p>
       <div className="st-pr-receipt-steps">
         <Footprints size={24} color="#FF9A4D" />
-        <p><strong>{stepsPerMinute} steps</strong> = 1 minute<small>On iPhone</small></p>
+        <p><strong>{rateSteps} steps</strong> = {rateMinutes} minutes<small>iPhone and Android</small></p>
       </div>
-      <div className="st-pr-receipt-total"><span>{minutes} min of Instagram</span><strong>{(minutes * stepsPerMinute).toLocaleString('en-US')} steps</strong></div>
+      <div className="st-pr-receipt-total"><span>{minutes} min of Instagram</span><strong>{((minutes / rateMinutes) * rateSteps).toLocaleString('en-US')} steps</strong></div>
     </div>
   );
 }
@@ -93,7 +97,7 @@ function Question({ question, answer }: { question: string; answer: string }) {
 }
 
 export default function PricingPage() {
-  const columns = [faqs.slice(0, 3), faqs.slice(3)];
+  const columns = [faqs.slice(0, 4), faqs.slice(4)];
   return (
     <div className="st-page st-pr">
       <script type="application/ld+json">{JSON.stringify(applicationSchema)}</script>
@@ -104,7 +108,7 @@ export default function PricingPage() {
             <div className="st-pr-hero-copy">
               <p className="st-clock"><Card size={16} /><span>Pricing</span><span className="st-pr-clock-long" aria-hidden="true">·</span><span className="st-pr-clock-long">US prices checked {PRODUCT_FACTS.pricesCheckedOn}</span></p>
               <h1 id="pricing-title">Know the price before you <span className="st-pr-accent">tap install.<svg viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 40 2, 80 15, 120 8 S 200 3, 237 10" /></svg></span></h1>
-              <p className="st-pr-lede">Mozy is a free download on both stores. On iPhone, the features need a Mozy Premium subscription. On Android, Mozy has in-app purchases.</p>
+              <p className="st-pr-lede">Mozy is a free download on both stores, and Mozy Pro starts with a {trialDays}-day free trial. On iPhone, the features need Mozy Pro. On Android, a free plan locks up to 3 apps.</p>
               <div className="st-pr-hero-actions">
                 <a href="#plans" className="st-pr-button">See the plans <ArrowRight size={16} /></a>
                 <a href="/#how" className="st-pr-ghost">How Mozy works</a>
@@ -140,27 +144,27 @@ export default function PricingPage() {
               <header className="st-pr-plan-head">
                 <span className="st-pr-plan-icon"><Smartphone size={20} /></span>
                 <div><h3 className="st-pr-plan-platform">iPhone</h3><p className="st-pr-plan-os">{ios.minOs}</p></div>
-                <span className="st-pr-plan-tag">Free download</span>
+                <span className="st-pr-plan-tag">{trialDays}-day free trial</span>
               </header>
-              <p className="st-pr-plan-lede">Mozy Premium unlocks the features:</p>
+              <p className="st-pr-plan-lede">Mozy Pro unlocks the features:</p>
               <div className="st-pr-prices">
                 <div className="st-pr-price"><span>Monthly</span><strong>{usd(monthlyUsd)}</strong><small>a month</small></div>
                 <div className="st-pr-price is-yearly"><span>Yearly</span><strong>{usd(yearlyUsd)}</strong><small>a year, about {usd(yearlyUsd / 12)} a month</small></div>
               </div>
-              <p className="st-pr-plan-note">An active subscription is required for the features. Cancel anytime in your iPhone’s Settings.</p>
+              <p className="st-pr-plan-note">Mozy Pro starts with a {trialDays}-day free trial. After the trial, an active subscription is required for the features. Cancel anytime in your iPhone’s Settings.</p>
               <StoreButton store="ios" placement="PRICING-PAGE" />
             </article>
             <article className="st-pr-plan is-android">
               <header className="st-pr-plan-head">
                 <span className="st-pr-plan-icon"><Smartphone size={20} /></span>
                 <div><h3 className="st-pr-plan-platform">Android</h3><p className="st-pr-plan-os">{android.minOs}</p></div>
-                <span className="st-pr-plan-tag">Free download</span>
+                <span className="st-pr-plan-tag">Free plan</span>
               </header>
-              <p className="st-pr-plan-lede">Free to download, with in-app purchases:</p>
+              <p className="st-pr-plan-lede">The free plan locks up to 3 apps. Mozy Pro locks every app:</p>
               <div className="st-pr-prices is-single">
                 <div className="st-pr-price"><span>In-app purchases</span><strong>{usd(lowestUsd)}–{usd(highestUsd)}</strong><small>per item</small></div>
               </div>
-              <p className="st-pr-plan-note">Prices as Google Play lists them for the US.</p>
+              <p className="st-pr-plan-note">Mozy Pro is billed monthly or yearly and starts with a {trialDays}-day free trial. Prices as Google Play lists them for the US.</p>
               <StoreButton store="android" placement="PRICING-PAGE" />
             </article>
           </div>

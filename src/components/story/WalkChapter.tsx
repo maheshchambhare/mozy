@@ -15,7 +15,9 @@ import { Bird, Butterfly, Cloud, Cottage, Deer, Gate, Rabbit, Signpost, Windmill
 const MEADOW_WIDTH = 5000;
 const GATE_LEFT = 3040;
 const PATH_Y = 884;
-const STEPS = 3400;
+const STEPS = 3000;
+// The default rate on both store listings: every 100 steps earns 3 minutes.
+const minutesFor = (steps: number) => Math.floor(steps / 100) * 3;
 const UNLOCK_AT = 0.93;
 // The sky is bright enough for dark type from here on; before it, the copy is light.
 const DAYBREAK = 0.36;
@@ -165,7 +167,7 @@ function walkScene({ root, first, select, motion }: SceneContext) {
     if (steps !== lastSteps) {
       lastSteps = steps;
       if (stepsText) stepsText.textContent = steps.toLocaleString('en-US');
-      if (minutesText) minutesText.textContent = String(Math.floor(steps / 34));
+      if (minutesText) minutesText.textContent = String(minutesFor(steps));
     }
     stage.classList.toggle('is-unlocked', progress >= UNLOCK_AT);
     copy?.classList.toggle('is-night', motion && progress < DAYBREAK);
@@ -312,11 +314,11 @@ export function WalkChapter() {
 
         <div className="st-walk-copy">
           <p className="st-walk-eyebrow"><Footprints size={15} color="currentColor" />The walk</p>
-          <h2 id="walk-title">Every <span className="st-walk-accent">34 steps<svg viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 40 2, 80 15, 120 8 S 200 3, 237 10" /></svg></span> buys you a minute.</h2>
+          <h2 id="walk-title">Every <span className="st-walk-accent">100 steps<svg viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 40 2, 80 15, 120 8 S 200 3, 237 10" /></svg></span> buys you 3 minutes.</h2>
           <div className="st-walk-meter">
             <p className="st-walk-stat"><strong data-walk-steps>{STEPS.toLocaleString('en-US')}</strong><span>steps walked</span></p>
             <span className="st-walk-arrow" aria-hidden="true"><ArrowRight size={18} /></span>
-            <p className="st-walk-stat is-earned"><strong><span data-walk-min>{Math.floor(STEPS / 34)}</span><small>min</small></strong><span>screen time earned</span></p>
+            <p className="st-walk-stat is-earned"><strong><span data-walk-min>{minutesFor(STEPS)}</span><small>min</small></strong><span>screen time earned</span></p>
           </div>
           <p className="st-walk-lede">Around the block, to the shop, the long way home. Mozy counts your steps on your phone, with no GPS.</p>
         </div>

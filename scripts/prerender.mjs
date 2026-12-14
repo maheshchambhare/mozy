@@ -20,6 +20,12 @@ try {
   const { default: App } = await server.ssrLoadModule('/src/App.tsx');
   // Articles on editorial hold stay out of the build and the sitemap until the owner confirms them.
   const articles=JSON.parse(await readFile('src/data/mozy-articles.json','utf8')).filter(article=>!article.editorial?.hold);
+  // The day each static page's content last changed. Change a date here when that page's words change, not on every build.
+  const STATIC_LASTMOD = { '/': '2026-12-14', '/pricing': '2026-12-14', '/blog': '2026-12-14', '/privacy': '2026-12-14' };
+  const articleDates = article => {
+    const published = article.schema?.article?.datePublished || '';
+    return { published, updated: article.editorial?.updatedAt || article.schema?.article?.dateModified || published };
+  };
   const routes=[
     {path:'/',component:LandingPage},
     {path:'/pricing',component:PricingPage},
@@ -49,12 +55,19 @@ try {
     await mkdir(dirname(file),{recursive:true});await writeFile(file,html);
   }
   const sitemapEntries = routes.filter(route => !route.unlisted).map(route => {
-    const lastmod = route.article?.editorial?.updatedAt || route.article?.schema?.article?.dateModified;
+    const lastmod = route.article ? articleDates(route.article).updated : STATIC_LASTMOD[route.path];
     const changefreq = route.path === '/' || route.path === '/pricing' ? 'daily' : 'weekly';
     const priority = route.path === '/' ? '1.0' : route.path === '/pricing' ? '0.9' : route.path.startsWith('/blog/') ? '0.8' : '0.7';
     return `  <url>\n    <loc>${siteUrl}${route.path}</loc>\n${lastmod ? `    <lastmod>${escape(lastmod)}</lastmod>\n` : ''}    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
   }).join('\n');
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries}\n</urlset>\n`;
   await writeFile('dist/sitemap.xml', sitemap);
+  // RSS feed of the journal, newest change first, so feed readers and crawlers see new and updated articles.
+  const rssDate = date => new Date(`${date.slice(0, 10)}T12:00:00Z`).toUTCString();
+  const feedItems = articles.map(article => ({ article, ...articleDates(article) })).filter(item => item.updated)
+    .sort((a, b) => b.updated.localeCompare(a.updated) || a.article.slug.localeCompare(b.article.slug))
+    .map(({ article, published, updated }) => `  <item>\n    <title>${escape(article.seo.h1)}</title>\n    <link>${siteUrl}/blog/${article.slug}</link>\n    <guid isPermaLink="true">${siteUrl}/blog/${article.slug}</guid>\n    <pubDate>${rssDate(published || updated)}</pubDate>\n    <description>${escape(article.content?.answer || article.seo.metaDescription)}</description>\n  </item>`).join('\n');
+  const feed = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n  <title>Mozy Journal</title>\n  <link>${siteUrl}/blog</link>\n  <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml" />\n  <description>Guides from the maker of Mozy: app blockers, walk-to-unlock apps and screen time.</description>\n  <language>en-us</language>\n${feedItems}\n</channel>\n</rss>\n`;
+  await writeFile('dist/feed.xml', feed);
   console.log(`Prerendered ${routes.length} pages (including 404.html) with unique metadata, /pricing, and full sitemap with lastmod.`);
 } finally { await server.close(); }

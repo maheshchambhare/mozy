@@ -48,11 +48,12 @@ export const socialLinks = [
 ] as const;
 
 export const faqs = [
-  ['How do steps become screen time?', 'Mozy counts your steps on your phone. Every 34 steps earns one minute for the apps you’ve locked. When your minutes run out, those apps lock again until you walk some more.'],
+  ['How do steps become screen time?', 'Mozy counts your steps on your phone. Every 100 steps earns 3 minutes for the apps you’ve locked. When your minutes run out, those apps lock again until you walk some more.'],
   ['Which apps can I lock?', 'Instagram, TikTok, YouTube, games, or any other app you pick from your phone’s app list.'],
   ['How is that different from a screen-time limit?', 'A timer asks for willpower at your weakest moment, and it’s easy to dismiss when you’re tired. Mozy asks for a short walk instead: you earn the minutes first, then spend them.'],
   ['Does Mozy track my location?', 'No. Mozy counts steps with your phone’s own sensors, without GPS, and you don’t need an account.'],
-  ['Is Mozy free?', 'The download is free on both stores. On iPhone, the features need Mozy Premium: $4.99 a month or $29.99 a year in the US. On Android, Mozy is a free download with in-app purchases.'],
+  ['Is Mozy free?', 'The download is free on both stores, and Mozy Pro starts with a 7-day free trial. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US. On Android, the free plan locks up to 3 apps, and Mozy Pro locks every app you choose.'],
+  ['Is there an app that makes you walk to unlock Instagram or TikTok?', 'Yes. Mozy is one. You pick the apps to lock, such as Instagram, TikTok or YouTube, and every 100 steps you walk earns 3 minutes on them. It works on iPhone and on Android.'],
   ['Which phones does it work on?', 'iPhone with iOS 16.4 or later, and Android phones with Android 8.0 or later.'],
   ['Who makes Mozy?', `${FOUNDER.name}, an indie developer and the founder of ${COMPANY.name}. Questions and feature ideas go straight to him at ${COMPANY.email}.`],
 ] as const;
@@ -64,7 +65,7 @@ const appNode = {
   alternateName: 'MOZY',
   operatingSystem: 'iOS 16.4+, Android 8.0+',
   applicationCategory: 'HealthApplication',
-  description: 'An app blocker and step counter: walking earns screen-time minutes for the apps you pick, and those apps lock when the minutes run out.',
+  description: 'An app blocker you unlock by walking: every 100 steps earns 3 minutes on the apps you pick, and those apps lock when the minutes run out.',
   url: 'https://mozy.mcrudra.com/',
   image: 'https://mozy.mcrudra.com/assets/icon.png',
   author: { '@id': FOUNDER.id },
@@ -73,11 +74,11 @@ const appNode = {
   offers: [
     { '@type': 'Offer', price: '0', priceCurrency: 'USD', name: 'Free download on the App Store and Google Play' },
     {
-      '@type': 'Offer', price: '4.99', priceCurrency: 'USD', name: 'Mozy Premium, monthly (iPhone)',
+      '@type': 'Offer', price: '4.99', priceCurrency: 'USD', name: 'Mozy Pro, monthly (iPhone), after a 7-day free trial',
       priceSpecification: { '@type': 'UnitPriceSpecification', price: '4.99', priceCurrency: 'USD', unitCode: 'MON' },
     },
     {
-      '@type': 'Offer', price: '29.99', priceCurrency: 'USD', name: 'Mozy Premium, yearly (iPhone)',
+      '@type': 'Offer', price: '29.99', priceCurrency: 'USD', name: 'Mozy Pro, yearly (iPhone), after a 7-day free trial',
       priceSpecification: { '@type': 'UnitPriceSpecification', price: '29.99', priceCurrency: 'USD', unitCode: 'ANN' },
     },
   ],

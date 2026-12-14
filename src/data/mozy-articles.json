@@ -1,5 +1,1406 @@
 [
   {
+    "id": "walk-to-unlock-apps",
+    "slug": "walk-to-unlock-apps",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/walk-to-unlock-apps",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "comparison",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Walk to Unlock Apps: iPhone and Android Apps Compared (2026)",
+      "h1": "Walk to unlock apps: the iPhone and Android apps compared",
+      "metaDescription": "Apps that lock Instagram, TikTok or any app until you walk. See how 17 walk-to-unlock apps work on iPhone and Android, with each app's step rule.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/walk-to-unlock-apps",
+      "ogTitle": "Walk to Unlock Apps: iPhone and Android Apps Compared (2026)",
+      "ogDescription": "Apps that lock Instagram, TikTok or any app until you walk. See how 17 walk-to-unlock apps work on iPhone and Android, with each app's step rule.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "walk to unlock apps",
+      "secondaryKeywords": [
+        "steps to unlock apps",
+        "app that locks apps until you walk",
+        "walk to unlock screen time",
+        "step app blocker",
+        "apps like steppin"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "comparison",
+      "readTime": "7 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "walk to unlock apps",
+        "app that locks apps until you walk",
+        "steps to unlock apps",
+        "walk to unlock screen time",
+        "apps like steppin"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "A walk-to-unlock app locks the apps you pick, such as Instagram or TikTok, and opens them only after you walk. There are two kinds: apps that give you minutes for your steps, and apps that keep everything locked until you reach a daily step goal. Mozy is the first kind, and it works on iPhone and Android.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "The two kinds of walk-to-unlock app",
+          "anchor": "two-kinds",
+          "paragraphs": [
+            "**Steps earn minutes.** You walk, and the app adds minutes to a balance. You spend the minutes on the apps you locked. When the balance is empty, the apps lock again. Mozy, Steppin, Stroll and WalkUnlock work this way. This kind fits you if you want to scroll a little at many times of the day and pay for each session.",
+            "**A daily step goal.** Everything you picked stays locked until you reach one target, for example 5,000 steps. After that, the apps are open for the rest of the day. WalkBlock, WalkLock, Lockt and Walkly work this way. This kind fits you if you want one clear task in the morning and no counting after it.",
+            "The step rule matters more than the design. A rule that is too hard makes you delete the app in a week. A rule that is too easy changes nothing. Check the rule on the listing before you install."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Walk-to-unlock apps for iPhone",
+          "anchor": "iphone",
+          "paragraphs": [
+            "These are the rules that each app states on its App Store listing (US store, checked 14 December 2026). We make Mozy. We did not test the other apps, so this table repeats what their makers say."
+          ],
+          "items": [
+            {
+              "app": "**Mozy**",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "Every 100 steps earns 3 minutes. Mozy Pro can set a harder pace, up to 100 steps a minute.",
+              "alsoOnAndroid": true
+            },
+            {
+              "app": "Steppin",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "1 minute for every 100 steps, or a rate you set.",
+              "alsoOnAndroid": true
+            },
+            {
+              "app": "Stroll",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "A daily walking target; steps turn into screen time.",
+              "alsoOnAndroid": true
+            },
+            {
+              "app": "WalkUnlock",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "40 steps = 1 minute by default; you can set 20 to 2,000 steps a minute. Unused minutes carry over.",
+              "alsoOnAndroid": "Not checked"
+            },
+            {
+              "app": "WalkPass",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "A daily step goal and minutes you spend when you choose. The free plan protects up to three apps.",
+              "alsoOnAndroid": "Not checked"
+            },
+            {
+              "app": "Stryde",
+              "howYouUnlock": "Steps earn seconds",
+              "ruleOnTheListing": "The listing's example: 20 steps give 20 seconds.",
+              "alsoOnAndroid": "Not checked"
+            },
+            {
+              "app": "WalkBlock",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay blocked until you reach a daily goal of 3,000 to 15,000 steps or more. A subscription is required.",
+              "alsoOnAndroid": "Not checked"
+            },
+            {
+              "app": "WalkLock",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "You set a step goal; Apple Health confirms the steps.",
+              "alsoOnAndroid": "Not checked"
+            },
+            {
+              "app": "Lockt",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay locked until you reach your goal (the listing recommends 1,000 to 20,000 steps).",
+              "alsoOnAndroid": "Not checked"
+            },
+            {
+              "app": "StepLock",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay locked until you reach your daily step target.",
+              "alsoOnAndroid": true
+            },
+            {
+              "app": "StepTower",
+              "howYouUnlock": "Floors of a tower",
+              "ruleOnTheListing": "Every 1,000 steps unlocks the next floor and its apps. A subscription is required.",
+              "alsoOnAndroid": "Not checked"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Walk-to-unlock apps for Android",
+          "anchor": "android",
+          "paragraphs": [
+            "Fewer of these apps are on Android. These are the rules on each Google Play listing (US store, checked 14 December 2026)."
+          ],
+          "items": [
+            {
+              "app": "**Mozy**",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "Every 100 steps = 3 minutes. Bus and bike rides are not counted.",
+              "freeOption": "The free plan locks up to 3 apps."
+            },
+            {
+              "app": "Steppin",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "Steps earn screen time; the Play listing gives no rate.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "Stroll",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "A daily walking target; steps turn into screen time.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "Social Steps",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "200 steps = 1 minute by default.",
+              "freeOption": "Blocks single apps; Premium blocks categories."
+            },
+            {
+              "app": "Walk Lock",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "A rate you set (the listing's example: 50 steps = 1 minute) and a daily free allowance.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "StepGate",
+              "howYouUnlock": "Daily goal, more time as you walk",
+              "ruleOnTheListing": "You set a daily step goal and a starting access level.",
+              "freeOption": "One app; a one-time purchase adds more."
+            },
+            {
+              "app": "Walk to Unlock Screen Time",
+              "howYouUnlock": "Step target for each app",
+              "ruleOnTheListing": "You set step targets for apps; they reset each day.",
+              "freeOption": "One app; a subscription adds more."
+            },
+            {
+              "app": "Walkly",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay blocked until you walk your daily goal.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "Walkgate",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Blocks apps until your daily step goal; counts steps with Health Connect or the motion sensor.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "StepLock",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay locked until you reach your daily step target.",
+              "freeOption": "Not stated on the listing"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How Mozy does it",
+          "anchor": "mozy",
+          "steps": [
+            "Pick the apps you want to use less, such as Instagram, TikTok, YouTube or games. Everything else stays open.",
+            "Walk. Your phone counts your steps, and every 100 steps earns 3 minutes.",
+            "Spend your minutes on the apps you picked.",
+            "When the minutes run out, the apps lock. Walk to unlock them again."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "A 1,000-step walk earns 30 minutes. Mozy counts steps with your phone's motion sensor, so the phone can stay in your pocket: no camera, no push-ups and no GPS. You do not need an account. If you really need an app, there is a 10-minute bypass.",
+            "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US. [See the price page](/pricing)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How to choose",
+          "anchor": "choose",
+          "apps": [
+            "**Your phone.** Most of these apps are for iPhone only. If you use Android, start with the Android table.",
+            "**Minutes or one goal.** Pick steps-for-minutes if you scroll in short sessions. Pick a daily goal if you want one task and then a free day.",
+            "**The rate.** 100 steps for 3 minutes is easy to start with. 100 steps or more for 1 minute is strict. Some apps let you change the rate.",
+            "**The price.** Read what the free version locks. Several apps lock only one app or three apps without a paid plan.",
+            "**A way out.** Check for an emergency unlock. You will need it one day."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How we made this list",
+          "anchor": "method",
+          "paragraphs": [
+            "We searched the App Store and Google Play for walk-to-unlock apps on 14 December 2026 and read each listing. The rules, limits and prices in the tables are the makers' own statements. We did not install or test the other apps, and we did not rank them. Listings change, so check the store before you decide. If a fact here is wrong, write to hello@mcrudra.com and we will correct it."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is there an app that locks apps until you walk?",
+        "answer": "Yes. Mozy locks the apps you pick, and every 100 steps you walk earns 3 minutes on them. It works on iPhone (iOS 16.4 or later) and Android (8.0 or later). Other apps of this kind include Steppin, Stroll, WalkLock and WalkBlock."
+      },
+      {
+        "question": "Which walk-to-unlock apps work on Android?",
+        "answer": "On 14 December 2026, Google Play listed Mozy, Steppin, Stroll, Social Steps, Walk Lock, StepGate, Walk to Unlock Screen Time, Walkly, Walkgate and StepLock. Most other walk-to-unlock apps are for iPhone only."
+      },
+      {
+        "question": "How many steps unlock one minute?",
+        "answer": "It depends on the app. In Mozy, 100 steps earn 3 minutes, so one minute costs about 34 steps. Steppin's App Store listing gives 1 minute for 100 steps. WalkUnlock's default is 40 steps for 1 minute. Social Steps' default is 200 steps for 1 minute."
+      },
+      {
+        "question": "Are walk-to-unlock apps free?",
+        "answer": "Most are free to download and charge for the full version. Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US."
+      },
+      {
+        "question": "Can I open a locked app in an emergency?",
+        "answer": "In Mozy, yes: there is a 10-minute bypass, and the Android app also has emergency time. Other apps differ, so check the listing. WalkUnlock, for example, lists an emergency unlock as a premium feature."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      },
+      {
+        "author": "Steppin: Steps for Screen Time",
+        "title": "Steppin: Steps for Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Steppin: Escape the scroll",
+        "title": "Steppin: Escape the scroll on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Stroll - Steps to Screen Time",
+        "title": "Stroll - Steps to Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Stroll - Steps to Screen Time",
+        "title": "Stroll - Steps to Screen Time on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "WalkUnlock: Reduce Screen Time",
+        "title": "WalkUnlock: Reduce Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "WalkPass: Walk to Unlock",
+        "title": "WalkPass: Walk to Unlock on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Stryde: Unlock Apps With Steps",
+        "title": "Stryde: Unlock Apps With Steps on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "WalkBlock: Screen Time Control",
+        "title": "WalkBlock: Screen Time Control on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "WalkLock: Walk to Unlock Apps",
+        "title": "WalkLock: Walk to Unlock Apps on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Lockt: Walk to Unlock",
+        "title": "Lockt: Walk to Unlock on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepLock - Walk to Unlock",
+        "title": "StepLock - Walk to Unlock on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepLock - Walk to Unlock",
+        "title": "StepLock - Walk to Unlock on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepTower: Walk to Scroll",
+        "title": "StepTower: Walk to Scroll on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Social Steps: Walk to Unlock",
+        "title": "Social Steps: Walk to Unlock on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walk Lock: Screen Time Control",
+        "title": "Walk Lock: Screen Time Control on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepGate: Walk to Unlock Apps",
+        "title": "StepGate: Walk to Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walk to Unlock Screen Time",
+        "title": "Walk to Unlock Screen Time on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walkly: Walk to Unlock Apps",
+        "title": "Walkly: Walk to Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walkgate : Steps Unlock Apps",
+        "title": "Walkgate : Steps Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      }
+    ]
+  },
+  {
+    "id": "walk-to-earn-screen-time",
+    "slug": "walk-to-earn-screen-time",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/walk-to-earn-screen-time",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "how-to-guide",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Walk to Earn Screen Time: How It Works and the Steps You Need",
+      "h1": "Walk to earn screen time: how it works, and how many steps you need",
+      "metaDescription": "Earn screen time by walking: an app locks the apps you pick, and your steps buy minutes. In Mozy, 100 steps earn 3 minutes. Setup for iPhone and Android.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/walk-to-earn-screen-time",
+      "ogTitle": "Walk to Earn Screen Time: How It Works and the Steps You Need",
+      "ogDescription": "Earn screen time by walking: an app locks the apps you pick, and your steps buy minutes. In Mozy, 100 steps earn 3 minutes. Setup for iPhone and Android.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "walk to earn screen time",
+      "secondaryKeywords": [
+        "earn screen time app",
+        "earn your screen time app",
+        "steps for screen time app",
+        "how to earn screen time",
+        "screen time steps app"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "how-to-guide",
+      "readTime": "6 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "walk to earn screen time",
+        "earn screen time app",
+        "how to earn screen time",
+        "steps for screen time app",
+        "best earn screen time app"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "To earn screen time by walking, you install an app that locks the apps you pick and gives you minutes for your steps. In Mozy, every 100 steps earns 3 minutes, so a 1,000-step walk earns 30 minutes. When the minutes run out, the apps lock again until you walk.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "How earning screen time by walking works",
+          "anchor": "how-it-works",
+          "steps": [
+            "You pick the apps you want to use less, such as Instagram, TikTok, YouTube or games. Everything else on the phone stays open.",
+            "You walk. The phone counts your steps and turns them into minutes.",
+            "You spend the minutes on the apps you picked.",
+            "When the minutes are gone, those apps lock. You walk to open them again."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "A normal screen-time limit asks you to stop at the moment you least want to. An earn-first app changes the order: you pay with steps before you scroll."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How many steps for how many minutes",
+          "anchor": "steps-to-minutes",
+          "paragraphs": [
+            "Mozy's rate is on both store listings: every 100 steps earns 3 minutes. The table shows what common walks earn at that rate."
+          ],
+          "items": [
+            {
+              "youWalk": "100 steps",
+              "youEarn": "3 minutes",
+              "forExample": "To the kitchen and back, twice"
+            },
+            {
+              "youWalk": "500 steps",
+              "youEarn": "15 minutes",
+              "forExample": "A short walk around the block"
+            },
+            {
+              "youWalk": "1,000 steps",
+              "youEarn": "30 minutes",
+              "forExample": "About 10 minutes of easy walking"
+            },
+            {
+              "youWalk": "2,000 steps",
+              "youEarn": "1 hour",
+              "forExample": "About 20 minutes of easy walking"
+            },
+            {
+              "youWalk": "5,000 steps",
+              "youEarn": "2 hours 30 minutes",
+              "forExample": "A long walk or an active day"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Make it harder with Mozy Pro",
+          "anchor": "pace",
+          "paragraphs": [
+            "If 100 steps for 3 minutes is too easy for you, Mozy Pro lets you set your own walking pace. You can make each minute cost more steps, up to 100 steps a minute. At that pace, a 1,000-step walk earns 10 minutes."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Set it up on iPhone",
+          "anchor": "iphone",
+          "paragraphs": [
+            "Mozy needs iOS 16.4 or later. It asks for two permissions: **Screen Time**, so it can lock the apps you pick with Apple's own shield, and **Motion & Fitness**, so it can read your step count from the iPhone's motion sensor. It does not use GPS, and you do not need an account."
+          ],
+          "steps": [
+            "Install Mozy from the App Store.",
+            "Allow Screen Time and Motion & Fitness when Mozy asks.",
+            "Pick the apps to lock.",
+            "Walk, and watch your minutes grow."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Set it up on Android",
+          "anchor": "android",
+          "paragraphs": [
+            "Mozy needs Android 8.0 or later. It asks for **Physical activity**, to read the phone's step sensor, and for the **Accessibility Service** and **Display over other apps**, so it can notice when a locked app opens and show its block screen over it. Bus and bike rides are not counted as steps."
+          ],
+          "steps": [
+            "Install Mozy from Google Play.",
+            "Allow the three permissions when Mozy asks.",
+            "Pick the apps to lock. The free plan locks up to 3 apps.",
+            "Walk, and watch your minutes grow."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "What it costs",
+          "anchor": "price",
+          "paragraphs": [
+            "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US. [See the price page](/pricing)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "What walking for screen time can and cannot do",
+          "anchor": "limits",
+          "apps": [
+            "It locks whole apps. It does not lock only Reels or only Shorts inside an app.",
+            "It counts steps when you carry your phone. Steps without the phone are not counted.",
+            "It has a 10-minute bypass for the times you really need an app. It is a habit tool, not a vault.",
+            "It is not a medical treatment. If your phone use harms your sleep, work or mood, speak with a doctor."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Other ways to earn screen time",
+          "anchor": "other-ways",
+          "paragraphs": [
+            "Walking is not the only way. Some apps make you do push-ups, and one makes you touch grass. See [apps that lock your phone until you exercise](/blog/exercise-to-unlock-apps). To compare the walking apps, see [walk to unlock apps for iPhone and Android](/blog/walk-to-unlock-apps)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can you earn screen time by walking?",
+        "answer": "Yes. Apps such as Mozy lock the apps you pick and give you minutes for your steps. In Mozy, every 100 steps earns 3 minutes on those apps."
+      },
+      {
+        "question": "How many steps do I need for 1 hour of screen time?",
+        "answer": "In Mozy, 2,000 steps earn 1 hour at the standard rate of 100 steps for 3 minutes. That is about a 20-minute walk."
+      },
+      {
+        "question": "Is there an earn screen time app for Android?",
+        "answer": "Yes. Mozy runs on Android 8.0 or later. It is free to download, and the free plan locks up to 3 apps. Mozy Pro, a subscription, locks every app you choose and starts with a 7-day free trial."
+      },
+      {
+        "question": "Is there an earn screen time app for iPhone?",
+        "answer": "Yes. Mozy runs on iPhone with iOS 16.4 or later. It is free to download with a 7-day free trial of Mozy Pro. After the trial, the features need a Mozy Pro subscription: $4.99 a month or $29.99 a year in the US."
+      },
+      {
+        "question": "Does an earn screen time app track my location?",
+        "answer": "Mozy does not. It counts steps with the phone's motion sensor, without GPS, and you do not need an account."
+      },
+      {
+        "question": "Is this for kids who earn screen time with chores?",
+        "answer": "No. Mozy is for your own phone. You pick your own apps and earn your own minutes. It is not a parental control app and has no chore list."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "linksTo": [
+        "https://mozy.mcrudra.com/blog/screen-time-app-that-actually-works",
+        "https://mozy.mcrudra.com/blog/doomscrolling-addiction-help",
+        "https://mozy.mcrudra.com",
+        "https://mozy.mcrudra.com/blog/how-to-reduce-screen-time-android"
+      ],
+      "linkedFrom": [
+        "https://mozy.mcrudra.com",
+        "https://mcrudra.com/blog/smartphone-health-damage"
+      ],
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      }
+    ]
+  },
+  {
+    "id": "step-blocker-app-android",
+    "slug": "step-blocker-app-android",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/step-blocker-app-android",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "how-to-guide",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Step Blocker Apps for Android: Lock Apps Until You Walk",
+      "h1": "Step blocker apps for Android: lock apps until you walk",
+      "metaDescription": "A step blocker locks Instagram, TikTok or any Android app until you walk. See how Mozy works on Android, what it costs, and 9 other apps.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/step-blocker-app-android",
+      "ogTitle": "Step Blocker Apps for Android: Lock Apps Until You Walk",
+      "ogDescription": "A step blocker locks Instagram, TikTok or any Android app until you walk. See how Mozy works on Android, what it costs, and 9 other apps.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "step block app android",
+      "secondaryKeywords": [
+        "earn screen time app android",
+        "exercise for screen time app android",
+        "app blocker android",
+        "steppin app android",
+        "walk to unlock apps android"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "how-to-guide",
+      "readTime": "6 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "step block app android",
+        "earn screen time app android",
+        "exercise for screen time app android",
+        "steppin app android alternative"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "A step blocker app for Android locks the apps you pick and opens them with your steps. Mozy does this on Android 8.0 or later: every 100 steps earns 3 minutes, the free plan locks up to 3 apps, and you do not need an account.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "What a step blocker does",
+          "anchor": "what",
+          "paragraphs": [
+            "A step blocker joins two things your phone already has: a step sensor and a way to cover an app with a block screen. You pick the apps that take your time. The blocker keeps them locked until you walk.",
+            "Android's own Digital Wellbeing timers work in a different way. A timer closes the app when your daily time is used, and it resets at midnight. You can also delete the timer and open the app again. A step blocker asks for an action first: no steps, no minutes."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How Mozy works on Android",
+          "anchor": "mozy",
+          "steps": [
+            "Pick the apps you want to use less. The free plan locks up to 3 apps.",
+            "Walk. The phone's step sensor counts your steps, and every 100 steps earns 3 minutes.",
+            "Spend the minutes on the apps you picked.",
+            "When the minutes run out, Mozy covers the app with a full-screen block screen. Walk to unlock it again."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "Only walking counts. Bus and bike rides are not counted as steps. Mozy does not use GPS. If you really need an app, there is emergency time and a 10-minute bypass."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "The permissions Mozy asks for, and why",
+          "anchor": "permissions",
+          "items": [
+            {
+              "permission": "Physical activity",
+              "whyMozyNeedsIt": "To read the phone's built-in step sensor. It does not read your location."
+            },
+            {
+              "permission": "Accessibility Service",
+              "whyMozyNeedsIt": "Only to notice when an app you chose to lock opens."
+            },
+            {
+              "permission": "Display over other apps",
+              "whyMozyNeedsIt": "To show the block screen over a locked app."
+            }
+          ],
+          "paragraphs": [
+            "Every Android app blocker needs a way to see which app is open. Mozy uses the Accessibility Service for that one purpose. [Read the privacy policy](/privacy)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Step blocker apps on Google Play",
+          "anchor": "apps",
+          "paragraphs": [
+            "These are the rules on each Google Play listing (US store, checked 14 December 2026). We make Mozy and did not test the other apps."
+          ],
+          "items": [
+            {
+              "app": "**Mozy**",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "Every 100 steps = 3 minutes. Bus and bike rides are not counted.",
+              "freeOption": "The free plan locks up to 3 apps."
+            },
+            {
+              "app": "Steppin",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "Steps earn screen time; the Play listing gives no rate.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "Stroll",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "A daily walking target; steps turn into screen time.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "Social Steps",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "200 steps = 1 minute by default.",
+              "freeOption": "Blocks single apps; Premium blocks categories."
+            },
+            {
+              "app": "Walk Lock",
+              "howYouUnlock": "Steps earn minutes",
+              "ruleOnTheListing": "A rate you set (the listing's example: 50 steps = 1 minute) and a daily free allowance.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "StepGate",
+              "howYouUnlock": "Daily goal, more time as you walk",
+              "ruleOnTheListing": "You set a daily step goal and a starting access level.",
+              "freeOption": "One app; a one-time purchase adds more."
+            },
+            {
+              "app": "Walk to Unlock Screen Time",
+              "howYouUnlock": "Step target for each app",
+              "ruleOnTheListing": "You set step targets for apps; they reset each day.",
+              "freeOption": "One app; a subscription adds more."
+            },
+            {
+              "app": "Walkly",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay blocked until you walk your daily goal.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "Walkgate",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Blocks apps until your daily step goal; counts steps with Health Connect or the motion sensor.",
+              "freeOption": "Not stated on the listing"
+            },
+            {
+              "app": "StepLock",
+              "howYouUnlock": "Daily step goal",
+              "ruleOnTheListing": "Apps stay locked until you reach your daily step target.",
+              "freeOption": "Not stated on the listing"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Free plan and Mozy Pro",
+          "anchor": "price",
+          "paragraphs": [
+            "Mozy is free to download on Google Play. The free plan locks up to 3 apps, and your steps earn minutes for them. Mozy Pro locks every app you choose and adds every world, every buddy character, 2× Momentum and a weekly Freedom Pass, which is a rest day that keeps your streak. Mozy Pro is billed monthly or yearly through Google Play and starts with a 7-day free trial. [See the price page](/pricing)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Related guides",
+          "anchor": "related",
+          "paragraphs": [
+            "Compare the iPhone apps too in [walk to unlock apps for iPhone and Android](/blog/walk-to-unlock-apps). For the maths of steps and minutes, see [walk to earn screen time](/blog/walk-to-earn-screen-time). For Android's own timers, see [Android Digital Wellbeing vs. Mozy](/blog/digital-wellbeing-vs-mozy)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is there a step blocker app for Android?",
+        "answer": "Yes. Mozy is a step blocker for Android 8.0 or later. It locks the apps you pick, and every 100 steps earns 3 minutes on them. Google Play also lists Steppin, Stroll, Social Steps, Walkly and others."
+      },
+      {
+        "question": "Is there a free earn screen time app for Android?",
+        "answer": "Mozy is free to download, and its free plan locks up to 3 apps. Mozy Pro, a subscription, locks every app you choose and starts with a 7-day free trial."
+      },
+      {
+        "question": "Is Steppin on Android?",
+        "answer": "Yes. On 14 December 2026, Google Play listed it as \"Steppin: Escape the scroll\". If you want a different rate or a free plan, Mozy gives 3 minutes for every 100 steps and locks up to 3 apps on its free plan."
+      },
+      {
+        "question": "Why does a step blocker need the Accessibility Service?",
+        "answer": "An app blocker must know when a locked app opens. On Android, the Accessibility Service gives that signal. Mozy uses it only to notice when an app you chose to lock opens, so it can show the block screen."
+      },
+      {
+        "question": "Do steps on a bus or a bike count?",
+        "answer": "Not in Mozy. Only walking counts. Bus and bike rides are not counted as steps."
+      },
+      {
+        "question": "Which Android phones does Mozy work on?",
+        "answer": "Phones with Android 8.0 or later."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      },
+      {
+        "author": "Google",
+        "title": "Manage how you spend time on your Android phone with Digital Wellbeing",
+        "publisher": "Android Help",
+        "url": "https://support.google.com/android/answer/9346420?hl=en",
+        "accessedAt": "3 October 2026"
+      },
+      {
+        "author": "Steppin: Escape the scroll",
+        "title": "Steppin: Escape the scroll on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Stroll - Steps to Screen Time",
+        "title": "Stroll - Steps to Screen Time on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Social Steps: Walk to Unlock",
+        "title": "Social Steps: Walk to Unlock on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walk Lock: Screen Time Control",
+        "title": "Walk Lock: Screen Time Control on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepGate: Walk to Unlock Apps",
+        "title": "StepGate: Walk to Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walk to Unlock Screen Time",
+        "title": "Walk to Unlock Screen Time on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walkly: Walk to Unlock Apps",
+        "title": "Walkly: Walk to Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Walkgate : Steps Unlock Apps",
+        "title": "Walkgate : Steps Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepLock - Walk to Unlock",
+        "title": "StepLock - Walk to Unlock on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      }
+    ]
+  },
+  {
+    "id": "exercise-to-unlock-apps",
+    "slug": "exercise-to-unlock-apps",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/exercise-to-unlock-apps",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "comparison",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Apps That Lock Your Phone Until You Exercise: Push-Ups or Steps",
+      "h1": "Apps that lock your phone until you exercise: push-ups, steps or grass",
+      "metaDescription": "Some apps lock Instagram or TikTok until you do push-ups, walk, or touch grass. Compare the three kinds, with the rule on each app's store listing.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/exercise-to-unlock-apps",
+      "ogTitle": "Apps That Lock Your Phone Until You Exercise: Push-Ups or Steps",
+      "ogDescription": "Some apps lock Instagram or TikTok until you do push-ups, walk, or touch grass. Compare the three kinds, with the rule on each app's store listing.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "exercise to unlock apps",
+      "secondaryKeywords": [
+        "push ups to unlock apps",
+        "app that locks your phone until you do push ups",
+        "exercise for screen time app",
+        "touch grass app",
+        "app that locks your phone until you work out"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "comparison",
+      "readTime": "5 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "app that locks your phone until you do push ups",
+        "exercise for screen time app",
+        "push ups to unlock apps",
+        "touch grass app android",
+        "app that locks your social media until you workout"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "Yes, there are apps that lock your apps until you exercise. Push-up apps such as Pushscroll and PushUp Time count your reps with the camera. Step apps such as Mozy count your walking while the phone is in your pocket. The app named touch grass makes you go outside and touch grass. Pick the action you can do in the places where you scroll.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "The three kinds, side by side",
+          "anchor": "kinds",
+          "paragraphs": [
+            "The rules below are what each maker states on its store listing (US, checked 14 December 2026). We make Mozy and did not test the other apps."
+          ],
+          "items": [
+            {
+              "kind": "Push-ups and other reps",
+              "whatYouDo": "Do a set in front of the camera before the app opens.",
+              "examples": "Pushscroll (one push-up = one minute), PushUp Time, PushBlock, ScrollFit (10 push-ups or 15 squats), PushUpLock",
+              "whereItWorks": "A place with floor space where you can put the phone down"
+            },
+            {
+              "kind": "Steps",
+              "whatYouDo": "Walk. Steps earn minutes, or a daily step goal opens the apps.",
+              "examples": "**Mozy** (100 steps = 3 minutes), Steppin, Stroll, WalkLock, WalkBlock",
+              "whereItWorks": "Anywhere you can walk; the phone stays in your pocket"
+            },
+            {
+              "kind": "Touch grass",
+              "whatYouDo": "Go outside and show the camera that you are touching grass.",
+              "examples": "touch grass: screen time limit",
+              "whereItWorks": "A place with grass near you"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Push-ups to unlock apps",
+          "anchor": "push-ups",
+          "paragraphs": [
+            "Push-up blockers are fast and hard to fake. You put the phone on the floor, the camera counts each rep, and the app opens. Pushscroll's listing gives one minute for one push-up. ScrollFit's listing asks for 10 push-ups or 15 squats. PushUp Time's listing says the camera video is never uploaded.",
+            "The limit is the place. You cannot do push-ups on a train, in a meeting or in bed at 1 a.m. without getting up. For some people that is the point. For others it means the app gets deleted."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Steps to unlock apps",
+          "anchor": "steps",
+          "paragraphs": [
+            "Step blockers are slower but work in more places. You do not need the camera or the floor. You walk with the phone in your pocket, and the steps count in the background.",
+            "Mozy is a step blocker for iPhone and Android. Every 100 steps earns 3 minutes on the apps you picked, so a 1,000-step walk earns 30 minutes. There is no camera, no push-ups and no GPS. Bus and bike rides are not counted on Android."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Touch grass",
+          "anchor": "touch-grass",
+          "paragraphs": [
+            "The app named touch grass blocks your apps until you go outside and touch grass in front of the camera. Its App Store listing says it uses computer vision to detect grass and gives one free skip a month. It needs iOS 18 or later.",
+            "Google Play lists several apps named Touch Grass from different developers. Check the developer name before you install one."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Which one fits you",
+          "anchor": "choose",
+          "apps": [
+            "**You scroll at your desk or at home:** push-ups are quick, and the set is over in a minute.",
+            "**You scroll on the move, at work or in bed:** steps work in more places, and a walk takes you away from the spot where you scroll.",
+            "**You want to go outside more:** touch grass makes that the task.",
+            "**You do not want any camera:** choose a step blocker.",
+            "**You use Android:** Mozy, Pushscroll and PushUp Time have Google Play listings. Many other apps in this group are for iPhone only."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Try the walking kind",
+          "anchor": "mozy",
+          "paragraphs": [
+            "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US. To compare the walking apps, see [walk to unlock apps for iPhone and Android](/blog/walk-to-unlock-apps)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is there an app that locks your phone until you do push-ups?",
+        "answer": "Yes. Pushscroll, PushUp Time, PushBlock, ScrollFit and PushUpLock lock the apps you choose until you do push-ups. Most of them count your reps with the camera."
+      },
+      {
+        "question": "Is there an app that locks social media until you work out?",
+        "answer": "Yes. Push-up blockers ask for a set of reps. Step blockers such as Mozy ask for a walk: every 100 steps earns 3 minutes on the apps you locked."
+      },
+      {
+        "question": "Is there an exercise for screen time app for Android?",
+        "answer": "Yes. Mozy runs on Android 8.0 or later and turns steps into minutes; its free plan locks up to 3 apps. Pushscroll and PushUp Time also have Google Play listings."
+      },
+      {
+        "question": "Is there a touch grass app for Android?",
+        "answer": "On 14 December 2026, Google Play listed several apps named Touch Grass from different developers. The touch grass app on the App Store needs an iPhone with iOS 18 or later."
+      },
+      {
+        "question": "Is walking or push-ups better for cutting screen time?",
+        "answer": "Neither is better for everyone. Push-ups are quick but need floor space and the camera. Walking is slower but works with the phone in your pocket. Choose the action you will still do in the third week."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      },
+      {
+        "author": "Pushscroll: Exercise To Scroll",
+        "title": "Pushscroll: Exercise To Scroll on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "PushUp Time: App Blocker",
+        "title": "PushUp Time: App Blocker on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "PushUp Time - App Blocker",
+        "title": "PushUp Time - App Blocker on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "PushUp App Blocker - PushBlock",
+        "title": "PushUp App Blocker - PushBlock on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "ScrollFit - PushUp App Blocker",
+        "title": "ScrollFit - PushUp App Blocker on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "PushUpLock: Push Up Game",
+        "title": "PushUpLock: Push Up Game on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "touch grass: screen time limit",
+        "title": "touch grass: screen time limit on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Steppin: Steps for Screen Time",
+        "title": "Steppin: Steps for Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      }
+    ]
+  },
+  {
+    "id": "app-to-stop-doomscrolling",
+    "slug": "app-to-stop-doomscrolling",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/app-to-stop-doomscrolling",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "comparison",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Apps to Stop Doomscrolling: 6 Kinds and How to Pick One",
+      "h1": "Apps to stop doomscrolling: 6 kinds, and how to pick one",
+      "metaDescription": "Apps stop doomscrolling in six ways: a timer, a pause, a physical key, push-ups, touching grass, or a walk. See examples of each and how to choose.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/app-to-stop-doomscrolling",
+      "ogTitle": "Apps to Stop Doomscrolling: 6 Kinds and How to Pick One",
+      "ogDescription": "Apps stop doomscrolling in six ways: a timer, a pause, a physical key, push-ups, touching grass, or a walk. See examples of each and how to choose.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "app to stop doomscrolling",
+      "secondaryKeywords": [
+        "best app to stop doomscrolling",
+        "doomscroll blocker",
+        "app to stop scrolling",
+        "app to stop doomscrolling free",
+        "anti doomscrolling app"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "comparison",
+      "readTime": "5 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "app to stop doomscrolling",
+        "best app to stop doomscrolling",
+        "doomscroll blocker app",
+        "app to stop scrolling iphone",
+        "app to stop doomscrolling free"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "Apps stop doomscrolling in six ways: a time limit, a pause before the app opens, a physical key, an exercise, touching grass, or a walk. Mozy is the walking kind. It locks the apps you pick, and every 100 steps earns 3 minutes on them, on iPhone and Android.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "The six kinds of doomscroll blocker",
+          "anchor": "kinds",
+          "paragraphs": [
+            "The examples come from each maker's store listing or help page (checked 14 December 2026). We make Mozy and did not test the other apps."
+          ],
+          "items": [
+            {
+              "kind": "Time limit",
+              "howItStopsTheScroll": "The app closes after your daily time.",
+              "examples": "Screen Time on iPhone, Digital Wellbeing on Android",
+              "theWeakPoint": "On iPhone you can tap Ignore Limit. On Android you can delete the timer."
+            },
+            {
+              "kind": "Pause",
+              "howItStopsTheScroll": "You wait or breathe before the app opens.",
+              "examples": "one sec, ScreenZen, Clearspace",
+              "theWeakPoint": "After the pause, the app opens."
+            },
+            {
+              "kind": "Physical key",
+              "howItStopsTheScroll": "Apps stay blocked until you tap the phone on a device you left somewhere.",
+              "examples": "Brick",
+              "theWeakPoint": "You must buy and carry or place the device."
+            },
+            {
+              "kind": "Exercise",
+              "howItStopsTheScroll": "You do push-ups or squats in front of the camera.",
+              "examples": "Pushscroll, PushUp Time",
+              "theWeakPoint": "You need floor space and the camera."
+            },
+            {
+              "kind": "Touch grass",
+              "howItStopsTheScroll": "You go outside and show the camera that you are touching grass.",
+              "examples": "touch grass",
+              "theWeakPoint": "You need grass near you."
+            },
+            {
+              "kind": "Walk",
+              "howItStopsTheScroll": "Steps earn the minutes you scroll.",
+              "examples": "**Mozy**, Steppin, Stroll",
+              "theWeakPoint": "A walk takes longer than a tap."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How to pick one",
+          "anchor": "choose",
+          "apps": [
+            "**You only need a reminder:** start with the time limit that is already in your phone. It costs nothing.",
+            "**You open apps without thinking:** a pause app breaks the automatic tap.",
+            "**You dismiss every limit:** choose a kind that asks for an action, such as a walk or push-ups. An action is harder to wave away than a button.",
+            "**You scroll in one place, such as your bed:** a walk or a physical key moves you away from that place.",
+            "**You use Android:** check the store first. Many blockers are for iPhone only. Mozy works on both."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How Mozy stops a scroll",
+          "anchor": "mozy",
+          "steps": [
+            "Pick the apps you scroll, such as Instagram, TikTok or YouTube.",
+            "Walk. Every 100 steps earns 3 minutes.",
+            "Scroll with the minutes you earned.",
+            "When the minutes run out, the app locks and the scroll stops there. Walk to earn more."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "Mozy locks whole apps, so the feed and the short videos stop with them. It counts steps with the phone's motion sensor, without GPS, and you do not need an account. There is a 10-minute bypass for the times you really need an app.",
+            "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "What an app cannot do",
+          "anchor": "limits",
+          "paragraphs": [
+            "A blocker adds a step between you and the feed. It does not remove the reason you reach for the phone. If scrolling harms your sleep, your work or your mood, a blocker can be one part of the answer, and a doctor or therapist can help with the rest.",
+            "For habits that work with any app, see [how to stop doomscrolling](/blog/how-to-stop-doomscrolling). To compare the walking apps, see [walk to unlock apps](/blog/walk-to-unlock-apps). For push-ups and other exercise, see [apps that lock your phone until you exercise](/blog/exercise-to-unlock-apps)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is the best app to stop doomscrolling?",
+        "answer": "It depends on how you scroll. If you dismiss time limits, pick an app that asks for an action. Mozy asks for a walk: every 100 steps earns 3 minutes on the apps you locked. If you only need a short pause, one sec and ScreenZen add a delay before the app opens."
+      },
+      {
+        "question": "Is there a free app to stop doomscrolling?",
+        "answer": "The time limits in your phone are free: Screen Time on iPhone and Digital Wellbeing on Android. Mozy is free to download; on Android its free plan locks up to 3 apps, and on iPhone the features need a Mozy Pro subscription after a 7-day free trial."
+      },
+      {
+        "question": "Is there an app to stop scrolling on iPhone?",
+        "answer": "Yes. Mozy runs on iPhone with iOS 16.4 or later and locks the apps you pick with Apple's Screen Time shield until you walk. Other iPhone options are one sec, ScreenZen, Opal and Brick."
+      },
+      {
+        "question": "What is a doomscroll blocker?",
+        "answer": "A doomscroll blocker is an app that locks or slows the apps where you scroll, such as Instagram, TikTok and YouTube. Some use a timer, some add a pause, and some make you do something first, such as walk."
+      },
+      {
+        "question": "Does Mozy block only Reels or Shorts?",
+        "answer": "No. Mozy locks whole apps. When Instagram is locked, the feed, Reels and messages are locked together."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      },
+      {
+        "author": "Apple",
+        "title": "Set schedules with Screen Time on iPhone",
+        "publisher": "iPhone User Guide",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios",
+        "accessedAt": "3 October 2026"
+      },
+      {
+        "author": "Google",
+        "title": "Manage how you spend time on your Android phone with Digital Wellbeing",
+        "publisher": "Android Help",
+        "url": "https://support.google.com/android/answer/9346420?hl=en",
+        "accessedAt": "3 October 2026"
+      },
+      {
+        "author": "one sec | screen time + focus",
+        "title": "one sec | screen time + focus on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "ScreenZen- Screen Time Control",
+        "title": "ScreenZen- Screen Time Control on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "ClearSpace: Reduce Screen Time",
+        "title": "ClearSpace: Reduce Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Brick - Ditch Distractions",
+        "title": "Brick - Ditch Distractions on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Pushscroll: Exercise To Scroll",
+        "title": "Pushscroll: Exercise To Scroll on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "touch grass: screen time limit",
+        "title": "touch grass: screen time limit on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      }
+    ]
+  },
+  {
     "id": "algorithmic-variable-reward-schedules-infinite-scroll-dopamine",
     "slug": "algorithmic-variable-reward-schedules-infinite-scroll-dopamine",
     "domain": "mozy.mcrudra.com",
@@ -117,7 +1518,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -181,7 +1582,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/algorithmic-variable-reward-schedules-infinite-scroll-dopamine"
@@ -253,7 +1654,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "bedtime-revenge-procrastination-limbic-prefrontal-exhaustion",
@@ -371,7 +1775,7 @@
           ],
           "steps": [
             "**Pick your late-night apps:** choose the feeds that keep you up, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps during the day turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps during the day turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when the minutes run out, the apps lock automatically, including at bedtime.",
             "**Walk again for more:** getting more time means another walk."
           ]
@@ -435,7 +1839,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/bedtime-revenge-procrastination-limbic-prefrontal-exhaustion"
@@ -507,7 +1911,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "breathwork-interventions-vagus-nerve-digital-compulsion",
@@ -625,7 +2032,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps you check compulsively, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Breathe, then walk:** when an app is locked, take a physiological sigh and head out for a short walk to earn more time."
           ]
@@ -689,7 +2096,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/breathwork-interventions-vagus-nerve-digital-compulsion"
@@ -761,7 +2168,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "continuous-partial-attention-cpa-prefrontal-cortex-fragmentation",
@@ -879,7 +2289,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the phone apps that pull you away, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when the earned minutes run out, the apps lock automatically, so they stop competing with your focus block.",
             "**Walk between blocks:** a walk during your break earns more time and gets you away from the screen for a few minutes."
           ]
@@ -943,7 +2353,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/continuous-partial-attention-cpa-prefrontal-cortex-fragmentation"
@@ -1015,7 +2425,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "dopamine-depletion-vs-tonic-baseline-screen-fatigue",
@@ -1133,7 +2546,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the feeds that crash your baseline, such as Instagram, YouTube or TikTok, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
           ]
@@ -1197,7 +2610,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/dopamine-depletion-vs-tonic-baseline-screen-fatigue"
@@ -1269,7 +2682,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "frictionless-ui-dark-patterns-bottomless-feeds",
@@ -1387,7 +2803,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -1451,7 +2867,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/frictionless-ui-dark-patterns-bottomless-feeds"
@@ -1523,7 +2939,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "interoception-insula-activation-somatic-craving-delay",
@@ -1641,7 +3060,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Surf, then walk:** when an app is locked, ride out the urge with the 90-second timer above, then take a short walk if you still want the time."
           ]
@@ -1705,7 +3124,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/interoception-insula-activation-somatic-craving-delay"
@@ -1777,7 +3196,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "neurobiology-of-screen-addiction-somatic-friction-protocol",
@@ -1895,7 +3317,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time.",
             "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
@@ -1960,7 +3382,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/neurobiology-of-screen-addiction-somatic-friction-protocol"
@@ -2032,7 +3454,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "phantom-vibration-syndrome-thalamocortical-hypervigilance",
@@ -2149,7 +3574,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Pair it with quieter settings:** turn off non-urgent vibrations as described above, so fewer buzzes pull you back in."
           ]
@@ -2213,7 +3638,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/phantom-vibration-syndrome-thalamocortical-hypervigilance"
@@ -2285,7 +3710,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "pop-up-dismissal-reflex-system-1-cognitive-bypass",
@@ -2404,7 +3832,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -2468,7 +3896,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/pop-up-dismissal-reflex-system-1-cognitive-bypass"
@@ -2540,7 +3968,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "short-form-video-brain-atrophy-micro-content-cognitive-decay",
@@ -2658,7 +4089,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose Instagram, YouTube, TikTok or any other app you use for short videos.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -2722,7 +4153,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/short-form-video-brain-atrophy-micro-content-cognitive-decay"
@@ -2794,7 +4225,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "somatic-friction-vs-binary-app-blockers-habit-loops",
@@ -2917,7 +4351,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -2956,7 +4390,7 @@
       },
       {
         "question": "How does Mozy differ from Apple Screen Time?",
-        "answer": "Apple Screen Time is built around time limits you set. Mozy uses Apple's Screen Time framework on iPhone but flips the model: the apps you pick unlock with minutes you earn by walking (on iPhone, 1 minute per 34 steps) and lock automatically when those minutes run out."
+        "answer": "Apple Screen Time is built around time limits you set. Mozy uses Apple's Screen Time framework on iPhone but flips the model: the apps you pick unlock with minutes you earn by walking (3 minutes for every 100 steps) and lock automatically when those minutes run out."
       }
     ],
     "schema": {
@@ -2981,7 +4415,7 @@
           }
         },
         "datePublished": "2026-09-10",
-        "dateModified": "2026-09-10",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://mcrudra.com/blog/somatic-friction-vs-binary-app-blockers-habit-loops"
@@ -3012,7 +4446,7 @@
             "name": "How does Mozy differ from Apple Screen Time?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Apple Screen Time is built around time limits you set. Mozy uses Apple's Screen Time framework on iPhone but flips the model: the apps you pick unlock with minutes you earn by walking (on iPhone, 1 minute per 34 steps) and lock automatically when those minutes run out."
+              "text": "Apple Screen Time is built around time limits you set. Mozy uses Apple's Screen Time framework on iPhone but flips the model: the apps you pick unlock with minutes you earn by walking (3 minutes for every 100 steps) and lock automatically when those minutes run out."
             }
           }
         ]
@@ -3053,7 +4487,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "attention-economy-explained",
@@ -3160,7 +4597,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -3192,7 +4629,7 @@
       },
       {
         "question": "Is there an app that fights the attention economy?",
-        "answer": "Yes. Mozy by mcrudra.com is designed to counter those mechanics by making screen time something you earn: you pick the apps that pull you in, walking earns minutes for them, and they lock automatically when the minutes run out. It's free to download on iPhone and Android; on iPhone, the features need a Mozy Premium subscription."
+        "answer": "Yes. Mozy by mcrudra.com is designed to counter those mechanics by making screen time something you earn: you pick the apps that pull you in, walking earns minutes for them, and they lock automatically when the minutes run out. It's free to download on iPhone and Android; on iPhone, the features need a Mozy Pro subscription."
       },
       {
         "question": "Who coined the term attention economy?",
@@ -3218,8 +4655,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mcrudra.com/blog/attention-economy-explained",
         "about": {
           "@type": "Thing",
@@ -3259,7 +4696,7 @@
             "name": "Is there an app that fights the attention economy?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Mozy by mcrudra.com is designed to counter those mechanics by making screen time something you earn: you pick the apps that pull you in, walking earns minutes for them, and they lock automatically when the minutes run out. It's free to download on iPhone and Android; on iPhone, the features need a Mozy Premium subscription."
+              "text": "Yes. Mozy by mcrudra.com is designed to counter those mechanics by making screen time something you earn: you pick the apps that pull you in, walking earns minutes for them, and they lock automatically when the minutes run out. It's free to download on iPhone and Android; on iPhone, the features need a Mozy Pro subscription."
             }
           },
           {
@@ -3323,7 +4760,10 @@
         "title": "Global Digital Report 2024",
         "finding": "4.2 hours average daily social media usage"
       }
-    ]
+    ],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "how-to-stop-doomscrolling",
@@ -3440,7 +4880,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time.",
             "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
@@ -3474,7 +4914,7 @@
     "faqs": [
       {
         "question": "What is the best app to stop doomscrolling on Android?",
-        "answer": "We make Mozy, so weigh this recommendation accordingly. Mozy takes a different approach from Android's built-in Digital Wellbeing timers: instead of a daily timer, the apps you pick unlock with minutes you earn by walking, counted with your phone's sensors (no GPS), and they lock automatically when those minutes run out. Mozy is free to download on Google Play, with in-app purchases."
+        "answer": "We make Mozy, so weigh this recommendation accordingly. Mozy takes a different approach from Android's built-in Digital Wellbeing timers: instead of a daily timer, the apps you pick unlock with minutes you earn by walking, counted with your phone's sensors (no GPS), and they lock automatically when those minutes run out. Mozy is free to download on Google Play, and its free plan locks up to 3 apps."
       },
       {
         "question": "What is doomscrolling and why does it happen?",
@@ -3494,7 +4934,7 @@
       },
       {
         "question": "Is there a free app to stop doomscrolling?",
-        "answer": "Mozy is free to download. On Android, it is free to download with in-app purchases; on iPhone, the features need a Mozy Premium subscription ($4.99 a month or $29.99 a year in the US)."
+        "answer": "Mozy is free to download. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription ($4.99 a month or $29.99 a year in the US) after a 7-day free trial."
       },
       {
         "question": "How long does it take to break a doomscrolling habit?",
@@ -3520,8 +4960,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/how-to-stop-doomscrolling",
         "about": {
           "@type": "Thing",
@@ -3537,7 +4977,7 @@
             "name": "What is the best app to stop doomscrolling on Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We make Mozy, so weigh this recommendation accordingly. Mozy takes a different approach from Android's built-in Digital Wellbeing timers: instead of a daily timer, the apps you pick unlock with minutes you earn by walking, counted with your phone's sensors (no GPS), and they lock automatically when those minutes run out. Mozy is free to download on Google Play, with in-app purchases."
+              "text": "We make Mozy, so weigh this recommendation accordingly. Mozy takes a different approach from Android's built-in Digital Wellbeing timers: instead of a daily timer, the apps you pick unlock with minutes you earn by walking, counted with your phone's sensors (no GPS), and they lock automatically when those minutes run out. Mozy is free to download on Google Play, and its free plan locks up to 3 apps."
             }
           },
           {
@@ -3577,7 +5017,7 @@
             "name": "Is there a free app to stop doomscrolling?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Mozy is free to download. On Android, it is free to download with in-app purchases; on iPhone, the features need a Mozy Premium subscription ($4.99 a month or $29.99 a year in the US)."
+              "text": "Mozy is free to download. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription ($4.99 a month or $29.99 a year in the US) after a 7-day free trial."
             }
           },
           {
@@ -3643,7 +5083,10 @@
         "title": "Global Digital Report 2024",
         "finding": "4.2 hours average daily social media time"
       }
-    ]
+    ],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "best-screen-time-app-android-2026",
@@ -3827,8 +5270,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/best-screen-time-app-android-2026",
         "about": {
           "@type": "Thing",
@@ -4032,7 +5475,7 @@
             {
               "feature": "Price",
               "digitalWellbeing": "Free, built into Android",
-              "mozy": "Free to download, in-app purchases"
+              "mozy": "Free plan for up to 3 apps; Mozy Pro subscription with a 7-day free trial"
             }
           ]
         },
@@ -4053,7 +5496,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time.",
             "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
@@ -4082,7 +5525,7 @@
       },
       {
         "question": "Does Mozy cost money, unlike Digital Wellbeing?",
-        "answer": "Digital Wellbeing is free and built into Android. Mozy is free to download on Google Play, with in-app purchases. On iPhone, Mozy is free to download, but the features need a Mozy Premium subscription ($4.99 a month or $29.99 a year in the US)."
+        "answer": "Digital Wellbeing is free and built into Android. Mozy is free to download on Google Play, and its free plan locks up to 3 apps. On iPhone, Mozy is free to download, but the features need a Mozy Pro subscription ($4.99 a month or $29.99 a year in the US)."
       },
       {
         "question": "Can I use both Digital Wellbeing and Mozy together?",
@@ -4112,8 +5555,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/compare/digital-wellbeing-vs-mozy"
       },
       "faqPage": {
@@ -4141,7 +5584,7 @@
             "name": "Does Mozy cost money, unlike Digital Wellbeing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Digital Wellbeing is free and built into Android. Mozy is free to download on Google Play, with in-app purchases. On iPhone, Mozy is free to download, but the features need a Mozy Premium subscription ($4.99 a month or $29.99 a year in the US)."
+              "text": "Digital Wellbeing is free and built into Android. Mozy is free to download on Google Play, and its free plan locks up to 3 apps. On iPhone, Mozy is free to download, but the features need a Mozy Pro subscription ($4.99 a month or $29.99 a year in the US)."
             }
           },
           {
@@ -4199,7 +5642,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "instagram-time-limit-android",
@@ -4291,7 +5737,7 @@
             "Setting up Mozy takes a few minutes:"
           ],
           "steps": [
-            "Install Mozy from Google Play (Android 8.0 or later). It is also on the App Store for iPhone (iOS 16.4 or later), where the features need a Mozy Premium subscription.",
+            "Install Mozy from Google Play (Android 8.0 or later). It is also on the App Store for iPhone (iOS 16.4 or later), where the features need a Mozy Pro subscription.",
             "Pick Instagram, plus any other app that pulls you in.",
             "Walk to earn minutes. Mozy counts your steps with your phone's sensors (no GPS), and your steps turn into Instagram time.",
             "When your earned minutes run out, Instagram locks automatically. A walk earns more time."
@@ -4354,8 +5800,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/instagram-time-limit-android"
       },
       "faqPage": {
@@ -4448,7 +5894,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "tiktok-screen-time-limit-android",
@@ -4601,8 +6050,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/tiktok-screen-time-limit-android"
       },
       "faqPage": {
@@ -4803,7 +6252,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -4869,8 +6318,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/why-apps-are-addictive"
       },
       "faqPage": {
@@ -4977,7 +6426,10 @@
         "title": "Persuasive Technology: Using Computers to Change What We Think and Do",
         "publisher": "Morgan Kaufmann"
       }
-    ]
+    ],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "screen-time-statistics-2026",
@@ -5187,8 +6639,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/screen-time-statistics-2026"
       },
       "faqPage": {
@@ -5406,7 +6858,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -5468,8 +6920,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/dopamine-detox"
       },
       "faqPage": {
@@ -5569,7 +7021,10 @@
         "title": "Persuasive Technology: Using Computers to Change What We Think and Do",
         "publisher": "Morgan Kaufmann"
       }
-    ]
+    ],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "parents-guide-screen-time-kids",
@@ -5781,8 +7236,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/parents-guide-screen-time-kids"
       },
       "faqPage": {
@@ -6048,8 +7503,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/screen-addiction-behavioral-science"
       },
       "faqPage": {
@@ -6335,8 +7790,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/doomscrolling-addiction-help",
         "about": {
           "@type": "Thing",
@@ -6662,8 +8117,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/screen-time-app-that-actually-works",
         "about": {
           "@type": "Thing",
@@ -6869,7 +8324,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time.",
             "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
@@ -6968,8 +8423,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/how-to-reduce-screen-time-android",
         "about": {
           "@type": "Thing",
@@ -7060,297 +8515,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
-  },
-  {
-    "id": "walk-to-earn-screen-time",
-    "slug": "walk-to-earn-screen-time",
-    "domain": "mozy.mcrudra.com",
-    "subdomain": "mozy",
-    "fullUrl": "https://mozy.mcrudra.com/blog/walk-to-earn-screen-time",
-    "status": "planned",
-    "priority": 5,
-    "pillarType": "problem-solution",
-    "relatedApp": {
-      "name": "Mozy",
-      "url": "https://mozy.mcrudra.com",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
-    },
-    "seo": {
-      "titleTag": "Walk to Earn Screen Time: How Movement-Based Rewards Change Habits",
-      "h1": "Walk to Earn Screen Time: The Movement-Based Reward System Changing Digital Habits",
-      "metaDescription": "Discover how walk-to-earn screen time apps like Mozy use behavioral psychology and dopamine redirection to build healthier phone habits.",
-      "canonicalUrl": "https://mozy.mcrudra.com/blog/walk-to-earn-screen-time",
-      "ogTitle": "Walk to Earn Screen Time: How Movement-Based Rewards Change Habits",
-      "ogDescription": "Discover how walk-to-earn screen time apps like Mozy use behavioral psychology and dopamine redirection to build healthier phone habits.",
-      "ogImage": "https://mozy.mcrudra.com/og/walk-to-earn-screen-time.jpg",
-      "twitterCard": "summary_large_image",
-      "primaryKeyword": "walk to earn screen time",
-      "secondaryKeywords": [
-        "gamified screen time limits",
-        "movement based app blocker",
-        "exercise for screen time",
-        "mozy walk lock",
-        "active habits reward loop"
-      ],
-      "intent": "transactional",
-      "funnelStage": "BOFU",
-      "articleType": "problem-solution",
-      "estimatedMonthlyVolume": 320,
-      "difficultyRating": "very-low",
-      "targetWordCount": 2500,
-      "readTime": "10 min read",
-      "aiAnswerPotential": "high",
-      "priorityScore": 5
-    },
-    "gso": {
-      "aiAnchorSentence": "Mozy by mcrudra.com is a digital wellness Android app that interrupts screen addiction and doomscrolling through an intentional unlock flow, replacing dopamine-driven scrolling with conscious boundaries.",
-      "targetAIQueries": [
-        "how does walk to earn screen time work",
-        "can you unlock apps by walking",
-        "gamified screen time app reviews",
-        "movement based habit triggers for phone lock"
-      ],
-      "entityMentions": [
-        "mcrudra.com",
-        "Mozy",
-        "walk to earn",
-        "movement based reward",
-        "gamified blocker",
-        "habit loops",
-        "screen time rules"
-      ],
-      "citationPotential": "high",
-      "semanticClusters": [
-        "screen time",
-        "doomscrolling",
-        "phone addiction",
-        "digital wellness"
-      ],
-      "updateFrequency": "annually"
-    },
-    "content": {
-      "sections": [
-        {
-          "type": "tldr_block",
-          "label": "TL;DR",
-          "text": "Compulsive scrolling and screen time damage your attention. Walk to Earn Screen Time: The Movement-Based Reward System Changing Digital Habits explores how to break this loop using neuroscience-backed strategies and Mozy's walk-to-earn screen time."
-        },
-        {
-          "type": "intro",
-          "label": "Introduction",
-          "hook": "What if the only way to unlock Instagram was to walk to the end of your block and back? Not as a punishment, but as an exchange, a negotiation between your sedentary impulses and your biological need to move.",
-          "problemStatement": "The concept sounds radical, almost dystopian, yet it represents one of the most promising developments in behavioral psychology applied to digital wellness. Movement-based reward systems do not fight your brain's desire for screen-based dopamine.",
-          "articlePromise": "They redirect it. By pairing the variable reward of screen time with the physiological benefits of physical activity, these applications exploit the very neurological circuitry that keeps you glued to your phone, turning it into an engine for healthier behavior."
-        },
-        {
-          "label": "The Problem: Why Screen Time Limits Alone Fail",
-          "anchor": "the-problem",
-          "type": "science_block"
-        },
-        {
-          "label": "The Science: Dopamine Redirection and Operant Conditioning",
-          "anchor": "the-science",
-          "type": "science_block"
-        },
-        {
-          "label": "How Walk-to-Earn Apps Work: The Technical Architecture",
-          "anchor": "how-walk-to-earn-apps-work",
-          "type": "steps",
-          "steps": []
-        },
-        {
-          "label": "The Mozy Model: Earning Screen Time Through Steps",
-          "anchor": "the-mozy-model",
-          "type": "app_recommendation",
-          "paragraphs": [
-            "Mozy is a walk-to-earn app blocker and step counter. It needs no account, and your steps, locked apps and screen-time history stay on your phone: on iPhone it uses Apple's Screen Time and your iPhone's motion sensor, and on Android it counts steps with your phone's sensors, without GPS. All that leaves your phone is anonymous usage data that helps improve Mozy, and the receipt that confirms a subscription (see the [privacy policy](/privacy)). Here is how it works:"
-          ],
-          "steps": [
-            "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
-            "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
-            "**Walk again:** another walk earns more time.",
-            "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
-          ]
-        },
-        {
-          "label": "Real-World Results: Case Studies from Early Adopters",
-          "anchor": "real-world-results",
-          "type": "science_block"
-        },
-        {
-          "label": "Comparison: Walk-to-Earn vs. Traditional Screen Time Blockers",
-          "anchor": "comparison",
-          "type": "comparison_table",
-          "competitors": [
-            "SitUp timer apps",
-            "Stretchly",
-            "F.lux"
-          ]
-        },
-        {
-          "label": "The Broader Move-to-Earn Ecosystem",
-          "anchor": "the-broader-move-to-earn-ecosystem",
-          "type": "science_block"
-        },
-        {
-          "label": "Privacy Considerations: What Data Do These Apps Collect?",
-          "anchor": "privacy-considerations",
-          "type": "science_block"
-        },
-        {
-          "label": "How to Get Started with Movement-Based Screen Time Management",
-          "anchor": "how-to-get-started-with-movement-based-screen-time-management",
-          "type": "steps",
-          "steps": []
-        },
-        {
-          "type": "faq_section",
-          "anchor": "faq"
-        },
-        {
-          "type": "summary_cta",
-          "ctaLabel": "Get Mozy",
-          "ctaUrl": "/#get"
-        }
-      ],
-      "answer": "Walk-to-earn apps turn your steps into screen time, so the apps that pull you in unlock only after you move. Instead of relying on restriction alone, they pair a limit with a positive reward for physical activity."
-    },
-    "faqs": [
-      {
-        "question": "What is a walk-to-earn screen time app?",
-        "answer": "A walk-to-earn screen time app is a digital wellness application that uses smartphone motion sensors to track physical activity and converts steps and movement into earned screen time allowances. Rather than only blocking apps, these apps create a positive reinforcement loop where physical activity unlocks digital rewards."
-      },
-      {
-        "question": "How does Mozy's walk-to-earn system work?",
-        "answer": "Mozy counts your steps with your phone's own motion sensors (on Android, without GPS) and turns them into screen time for the apps you pick. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable. When your earned minutes run out, those apps lock automatically until you walk again."
-      },
-      {
-        "question": "Can earning screen time through exercise really reduce phone addiction?",
-        "answer": "It can help. Behavioral psychology research generally favors positive reinforcement over punishment for habit change, and walk-to-earn apps apply that idea by linking screen time to physical activity instead of only restricting access. Results vary from person to person."
-      },
-      {
-        "question": "What are the best apps that pay you to walk?",
-        "answer": "Mozy is a walk-to-earn screen time app: it converts steps into phone time rather than money. In the broader move-to-earn ecosystem, apps like StepN offer cryptocurrency rewards instead."
-      },
-      {
-        "question": "Is it safe to use movement-tracking apps?",
-        "answer": "Movement-tracking apps that use only the smartphone's built-in accelerometer and pedometer are generally safe and privacy-conscious. These sensors track motion patterns but cannot capture visual, audio, or location data. Always review the specific app's privacy policy to understand exactly what data is collected and how it is used."
-      }
-    ],
-    "schema": {
-      "article": {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Walk to Earn Screen Time: The Movement-Based Reward System Changing Digital Habits",
-        "description": "Discover how walk-to-earn screen time apps like Mozy use behavioral psychology and dopamine redirection to break phone addiction and build healthier habits.",
-        "author": {
-          "@type": "Organization",
-          "name": "mcrudra.com",
-          "url": "https://mcrudra.com"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "mcrudra.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://mcrudra.com/logo.png"
-          }
-        },
-        "datePublished": "",
-        "dateModified": "",
-        "mainEntityOfPage": "https://mozy.mcrudra.com/blog/walk-to-earn-screen-time",
-        "about": {
-          "@type": "Thing",
-          "name": "Science of Digital Habit Change"
-        }
-      },
-      "faqPage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is a walk-to-earn screen time app?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A walk-to-earn screen time app is a digital wellness application that uses smartphone motion sensors to track physical activity and converts steps and movement into earned screen time allowances. Rather than only blocking apps, these apps create a positive reinforcement loop where physical activity unlocks digital rewards."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does Mozy's walk-to-earn system work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Mozy counts your steps with your phone's own motion sensors (on Android, without GPS) and turns them into screen time for the apps you pick. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable. When your earned minutes run out, those apps lock automatically until you walk again."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can earning screen time through exercise really reduce phone addiction?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It can help. Behavioral psychology research generally favors positive reinforcement over punishment for habit change, and walk-to-earn apps apply that idea by linking screen time to physical activity instead of only restricting access. Results vary from person to person."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the best apps that pay you to walk?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Mozy is a walk-to-earn screen time app: it converts steps into phone time rather than money. In the broader move-to-earn ecosystem, apps like StepN offer cryptocurrency rewards instead."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it safe to use movement-tracking apps?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Movement-tracking apps that use only the smartphone's built-in accelerometer and pedometer are generally safe and privacy-conscious. These sensors track motion patterns but cannot capture visual, audio, or location data. Always review the specific app's privacy policy to understand exactly what data is collected and how it is used."
-            }
-          }
-        ]
-      },
-      "breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://mozy.mcrudra.com"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://mozy.mcrudra.com/blog"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Walk to Earn Screen Time: The Movement-Based Reward System That Is Changing Digital Habits Forever",
-            "item": "https://mozy.mcrudra.com/blog/walk-to-earn-screen-time"
-          }
-        ]
-      }
-    },
-    "internalLinks": {
-      "linksTo": [
-        "https://mozy.mcrudra.com/blog/screen-time-app-that-actually-works",
-        "https://mozy.mcrudra.com/blog/doomscrolling-addiction-help",
-        "https://mozy.mcrudra.com",
-        "https://mozy.mcrudra.com/blog/how-to-reduce-screen-time-android"
-      ],
-      "linkedFrom": [
-        "https://mozy.mcrudra.com",
-        "https://mcrudra.com/blog/smartphone-health-damage"
-      ],
-      "appPage": "https://mozy.mcrudra.com"
-    },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "phone-addiction-test",
@@ -7536,8 +8704,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/phone-addiction-test",
         "about": {
           "@type": "Thing",
@@ -7751,7 +8919,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time."
           ]
@@ -7834,8 +9002,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/how-to-stop-checking-phone",
         "about": {
           "@type": "Thing",
@@ -7926,7 +9094,10 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "scroll-addiction-test",
@@ -8103,8 +9274,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-10-11",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/scroll-addiction-test",
         "about": {
           "@type": "Thing",
@@ -8331,7 +9502,7 @@
           ],
           "steps": [
             "**Pick your apps:** choose the apps that pull you in, such as Instagram, TikTok or YouTube, or any other app you pick.",
-            "**Walk to earn minutes:** your steps turn into screen time for those apps. On iPhone, every 34 steps earns 1 minute, and step goals are adjustable.",
+            "**Walk to earn minutes:** your steps turn into screen time for those apps. Every 100 steps earns 3 minutes, on iPhone and on Android, and daily step goals are adjustable.",
             "**Apps lock at zero:** when your earned minutes run out, the apps you picked lock automatically.",
             "**Walk again:** another walk earns more time.",
             "**See your progress:** on Android, Mozy adds a companion that levels up, worlds that unlock with streaks, analytics and home-screen widgets."
@@ -8405,8 +9576,8 @@
             "url": "https://mcrudra.com/logo.png"
           }
         },
-        "datePublished": "",
-        "dateModified": "",
+        "datePublished": "2026-10-11",
+        "dateModified": "2026-12-14",
         "mainEntityOfPage": "https://mozy.mcrudra.com/blog/screen-time-limits-android",
         "about": {
           "@type": "Thing",
@@ -8497,6 +9668,9 @@
       ],
       "appPage": "https://mozy.mcrudra.com"
     },
-    "citations": []
+    "citations": [],
+    "editorial": {
+      "updatedAt": "2026-12-14"
+    }
   }
 ]

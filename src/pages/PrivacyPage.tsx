@@ -38,7 +38,7 @@ const staysOnPhone = [
 const sharedAnonymously: [string, string][] = [
   ["Screens opened and features used", "Firebase"],
   ["App version, phone model and approximate country", "Firebase"],
-  ["Purchase receipts, to confirm Premium", "App Store, Google Play, RevenueCat"],
+  ["Purchase receipts, to confirm Mozy Pro", "App Store, Google Play, RevenueCat"],
   ["Visits to this website", "PostHog"],
 ];
 
@@ -108,7 +108,7 @@ const sections: { id: string; num: string; icon: Icon; short: string; title: str
   {
     id: "purchases", num: "04", icon: Card, short: "Purchases", title: "Purchases and subscriptions",
     body: <>
-      <p>Mozy Premium is sold through the App Store and Google Play. Apple and Google take the payment, and we never see your card or bank details.</p>
+      <p>Mozy Pro is sold through the App Store and Google Play. Apple and Google take the payment, and we never see your card or bank details.</p>
       <p>Mozy uses <a href="https://www.revenuecat.com/privacy" {...out}>RevenueCat</a>, a subscription service, to check whether your purchase is active. RevenueCat receives the store's purchase receipt and a random ID, never your name or email.</p>
     </>,
   },
