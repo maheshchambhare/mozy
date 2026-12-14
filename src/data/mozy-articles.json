@@ -643,6 +643,758 @@
     ]
   },
   {
+    "id": "brick-alternatives",
+    "slug": "brick-alternatives",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/brick-alternatives",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "comparison",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Brick Alternatives: Block Apps Without the $59 Device (2026)",
+      "h1": "Brick alternatives: 7 ways to block apps without the $59 device",
+      "metaDescription": "Brick costs $59 and blocks apps until you tap the device. See 7 alternatives: NFC tags, key cards, strict software, push-ups, and walking with Mozy.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/brick-alternatives",
+      "ogTitle": "Brick Alternatives: Block Apps Without the $59 Device (2026)",
+      "ogDescription": "Brick costs $59 and blocks apps until you tap the device. See 7 alternatives: NFC tags, key cards, strict software, push-ups, and walking with Mozy.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "brick alternative",
+      "secondaryKeywords": [
+        "brick app alternative",
+        "brick app alternative free",
+        "brick app alternative for android",
+        "app blocker like brick",
+        "brick app cheaper alternative"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "comparison",
+      "readTime": "6 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "brick app alternative",
+        "brick alternative free",
+        "brick app alternative for android",
+        "app blocker like brick"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "Brick is a $59 device: you tap your phone on it to block apps, and you must go back to it to unblock them. The alternatives use an NFC tag or card that you supply, strict software, or a physical action. Mozy is the action kind with nothing to buy or carry: your apps stay locked until you walk.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "What Brick does, and what it costs",
+          "anchor": "brick",
+          "paragraphs": [
+            "Brick is a small physical device with a companion app. You choose the apps to block, then tap your phone on the Brick. The apps stay blocked until you tap the Brick again, so you can leave it in another room. Brick's site lists the device at $59.00 and a second model, Brick Night, at $129.00 (checked 14 December 2026). It works with iPhones on iOS 18.0 or later and Android phones on version 12.0 or later.",
+            "The idea works because the way out is not on your screen. People look for an alternative for three reasons: the price, the wait for shipping, and the risk of leaving the device at home."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Brick alternatives, side by side",
+          "anchor": "alternatives",
+          "paragraphs": [
+            "The facts come from each maker's site or store listing (US, checked 14 December 2026). We make Mozy and did not test the other apps."
+          ],
+          "items": [
+            {
+              "alternative": "**Mozy**",
+              "kind": "Physical action: walk",
+              "howYouUnblock": "Every 100 steps earns 3 minutes on the apps you locked.",
+              "whatYouNeed": "Only your phone. iPhone and Android."
+            },
+            {
+              "alternative": "Foqos",
+              "kind": "NFC tag or QR code",
+              "howYouUnblock": "Tap the phone on a tag, or scan a code, that you placed yourself.",
+              "whatYouNeed": "An NFC tag or a printed QR code."
+            },
+            {
+              "alternative": "Bloom",
+              "kind": "NFC key card",
+              "howYouUnblock": "Tap the Bloom card on the phone. Three emergency exits without the card.",
+              "whatYouNeed": "The Bloom card."
+            },
+            {
+              "alternative": "Unpluq",
+              "kind": "Key fob",
+              "howYouUnblock": "Use the Unpluq Tag, a key fob for your keychain.",
+              "whatYouNeed": "The Unpluq Tag. Unpluq has a free plan and a Premium subscription."
+            },
+            {
+              "alternative": "Opal",
+              "kind": "Strict software",
+              "howYouUnblock": "You wait for the session to end. Hard Mode, in Opal PRO, cannot be turned off.",
+              "whatYouNeed": "Opal PRO for Hard Mode: $99.99 a year or $19.99 a month."
+            },
+            {
+              "alternative": "Pushscroll",
+              "kind": "Physical action: push-ups",
+              "howYouUnblock": "One push-up gives one minute, counted by the camera.",
+              "whatYouNeed": "Floor space and the camera."
+            },
+            {
+              "alternative": "one sec",
+              "kind": "Pause",
+              "howYouUnblock": "A short delay runs before the app opens.",
+              "whatYouNeed": "Nothing. One app at no cost; more apps need one sec pro."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "The closest idea without a device: walk to unlock",
+          "anchor": "mozy",
+          "paragraphs": [
+            "Brick puts the key in another room. Mozy puts the key in your legs. Both make you do something away from the feed before you can scroll."
+          ],
+          "steps": [
+            "Pick the apps you want to use less, such as Instagram, TikTok or YouTube.",
+            "Walk. Every 100 steps earns 3 minutes on those apps.",
+            "Spend the minutes.",
+            "When the minutes run out, the apps lock. Walk to unlock them again."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "There is nothing to buy, ship or forget at home, and it works on both iPhone and Android. Mozy counts steps with the phone's motion sensor, without GPS, and you do not need an account.",
+            "The honest difference: Brick is stricter. With Brick the apps stay blocked until you reach the device. Mozy gives you minutes for steps, and it has a 10-minute bypass for urgent use. Choose Brick if you want a hard wall. Choose Mozy if you want to keep scrolling a little and pay for it with a walk.",
+            "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US. [See the price page](/pricing)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How to choose a Brick alternative",
+          "anchor": "choose",
+          "apps": [
+            "**You want the same thing for less money:** use an NFC app such as Foqos with a tag you place yourself.",
+            "**You forget things:** avoid tags and cards. Choose an action, such as a walk or push-ups, or strict software.",
+            "**You use Android:** check the store first. Mozy has a Google Play listing. Check each NFC app on Google Play before you buy a tag.",
+            "**You want to move more:** choose walking or push-ups. The block then gives you something back.",
+            "**You only open apps by reflex:** a pause app such as one sec may be enough."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Related guides",
+          "anchor": "related",
+          "paragraphs": [
+            "See [walk to unlock apps for iPhone and Android](/blog/walk-to-unlock-apps), [apps that lock your phone until you exercise](/blog/exercise-to-unlock-apps) and [Opal's price and its alternatives](/blog/is-opal-free)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is there a free alternative to Brick?",
+        "answer": "Apps that use your own NFC tag or a QR code, such as Foqos, cost less than a Brick. Mozy needs no device: it is free to download, its free plan on Android locks up to 3 apps, and on iPhone the features need a Mozy Pro subscription after a 7-day free trial."
+      },
+      {
+        "question": "Is there a Brick alternative for Android?",
+        "answer": "Yes. Brick itself works with Android 12.0 or later. Mozy works on Android 8.0 or later and needs no device: every 100 steps earns 3 minutes on the apps you locked."
+      },
+      {
+        "question": "How much does Brick cost?",
+        "answer": "On 14 December 2026, Brick's site listed the Brick at $59.00 and Brick Night at $129.00. The purchase includes the device and the companion app."
+      },
+      {
+        "question": "What is the difference between Brick and Mozy?",
+        "answer": "Brick is a device you buy: apps stay blocked until you tap the phone on it. Mozy is an app only: apps stay locked until you walk, and every 100 steps earns 3 minutes. Brick is stricter. Mozy needs nothing extra and adds walking to your day."
+      },
+      {
+        "question": "Can I make my own Brick with an NFC tag?",
+        "answer": "Some apps do this. Foqos, for example, blocks the apps you pick when you tap the phone on an NFC tag or scan a QR code that you placed yourself."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Brick LLC",
+        "title": "Brick: product page and questions",
+        "publisher": "getbrick.com.",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Brick - Ditch Distractions",
+        "title": "Brick - Ditch Distractions on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Foqos - Tap to Block",
+        "title": "Foqos - Tap to Block on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Bloom - Conquer Screen Time",
+        "title": "Bloom - Conquer Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Unpluq: Reduce Screen Time",
+        "title": "Unpluq: Reduce Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Opal OS Corporation",
+        "title": "Opal Pricing: Free and Opal PRO Plans",
+        "publisher": "opal.so.",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Pushscroll: Exercise To Scroll",
+        "title": "Pushscroll: Exercise To Scroll on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "one sec | screen time + focus",
+        "title": "one sec | screen time + focus on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      }
+    ]
+  },
+  {
+    "id": "free-app-blocker",
+    "slug": "free-app-blocker",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/free-app-blocker",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "comparison",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Free App Blockers for iPhone and Android: What Free Locks",
+      "h1": "Free app blockers for iPhone and Android: what the free plan really locks",
+      "metaDescription": "Most app blockers are free to download but limit the free plan. See what 9 blockers lock at no cost on iPhone and Android, and where a subscription starts.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/free-app-blocker",
+      "ogTitle": "Free App Blockers for iPhone and Android: What Free Locks",
+      "ogDescription": "Most app blockers are free to download but limit the free plan. See what 9 blockers lock at no cost on iPhone and Android, and where a subscription starts.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "free app blocker",
+      "secondaryKeywords": [
+        "app blocker free",
+        "app blocker free iphone",
+        "best app blocker for android free",
+        "app blocker no subscription",
+        "free app blockers"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "comparison",
+      "readTime": "5 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "free app blocker",
+        "free app blocker iphone",
+        "best free app blocker for android",
+        "app blocker no subscription"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "Most app blockers are free to download, but the free plan locks only a few apps or leaves out the strict mode. The tools in your phone cost nothing: Screen Time on iPhone and Digital Wellbeing on Android. Among other blockers, Opal's free plan has 3 rules, one sec covers one app, and Mozy's free plan on Android locks up to 3 apps.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "What each blocker gives you at no cost",
+          "anchor": "table",
+          "paragraphs": [
+            "The facts come from each maker's site or store listing (US, checked 14 December 2026). \"Free to download\" does not mean the same thing in each app, so read the middle column. We make Mozy and did not test the other apps."
+          ],
+          "items": [
+            {
+              "blocker": "Screen Time (iPhone)",
+              "atNoCost": "Everything. It is part of the iPhone.",
+              "paidPart": "None",
+              "howItBlocks": "Schedules and time allowances"
+            },
+            {
+              "blocker": "Digital Wellbeing (Android)",
+              "atNoCost": "Everything. It is part of Android.",
+              "paidPart": "None",
+              "howItBlocks": "Daily app timers"
+            },
+            {
+              "blocker": "**Mozy** on Android",
+              "atNoCost": "Locks up to 3 apps; steps earn minutes for them.",
+              "paidPart": "Mozy Pro subscription: every app, with a 7-day free trial",
+              "howItBlocks": "Walk: 100 steps = 3 minutes"
+            },
+            {
+              "blocker": "**Mozy** on iPhone",
+              "atNoCost": "The download and a 7-day free trial.",
+              "paidPart": "Mozy Pro subscription: $4.99 a month or $29.99 a year",
+              "howItBlocks": "Walk: 100 steps = 3 minutes"
+            },
+            {
+              "blocker": "Opal",
+              "atNoCost": "A free plan with 3 rules, on iPhone, Android and Mac.",
+              "paidPart": "Opal PRO: $99.99 a year or $19.99 a month; includes Hard Mode",
+              "howItBlocks": "Rules, timers and sessions"
+            },
+            {
+              "blocker": "one sec",
+              "atNoCost": "One app of your choice.",
+              "paidPart": "one sec pro for more apps",
+              "howItBlocks": "A pause before the app opens"
+            },
+            {
+              "blocker": "WalkPass (iPhone)",
+              "atNoCost": "Protects up to three apps.",
+              "paidPart": "WalkPass Pro",
+              "howItBlocks": "Walk to earn minutes"
+            },
+            {
+              "blocker": "StepGate (Android)",
+              "atNoCost": "Limits one app.",
+              "paidPart": "A one-time purchase for more apps",
+              "howItBlocks": "Walk toward a daily step goal"
+            },
+            {
+              "blocker": "Freedom",
+              "atNoCost": "A 7-day free trial.",
+              "paidPart": "$39.99 a year",
+              "howItBlocks": "Sessions that block apps and sites on all your devices"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Start with the blocker you already have",
+          "anchor": "built-in",
+          "paragraphs": [
+            "Before you install anything, try the tools in your phone. On iPhone, open Settings, tap Screen Time, and set a schedule or a time allowance. On Android, open Settings, tap Digital Wellbeing, and set a timer for an app. Both cost nothing and need no account.",
+            "Their weak point is the same: you set the limit, so you can also change it. If you keep doing that, you need a blocker that asks for more than a tap."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "How to read a free plan",
+          "anchor": "read",
+          "apps": [
+            "**How many apps does it lock?** One app, three apps and three rules are common limits.",
+            "**Is the strict mode in the free plan?** In several apps, the mode that you cannot turn off is in the paid plan.",
+            "**Is it a free plan or a free trial?** A trial ends. A plan stays.",
+            "**What does it ask from you?** A timer asks nothing. A pause asks you to wait. A walk asks for steps."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "A free plan that makes you walk",
+          "anchor": "mozy",
+          "paragraphs": [
+            "Mozy on Android has a free plan that locks up to 3 apps. For most people, three apps are enough: the one or two feeds that take the evening, and one game."
+          ],
+          "steps": [
+            "Pick the apps you want to use less, such as Instagram, TikTok or YouTube.",
+            "Walk. Every 100 steps earns 3 minutes on those apps.",
+            "Spend the minutes.",
+            "When the minutes run out, the apps lock. Walk to unlock them again."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "Mozy Pro is a subscription that locks every app you choose. It starts with a 7-day free trial on Android and iPhone. On iPhone, the features need Mozy Pro after the trial: $4.99 a month or $29.99 a year in the US. [See the price page](/pricing)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Related guides",
+          "anchor": "related",
+          "paragraphs": [
+            "See [step blocker apps for Android](/blog/step-blocker-app-android), [Opal's price and its alternatives](/blog/is-opal-free) and [apps to stop doomscrolling](/blog/app-to-stop-doomscrolling)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is there an app blocker that costs nothing?",
+        "answer": "Yes. Screen Time on iPhone and Digital Wellbeing on Android are part of the phone and cost nothing. Among other apps, Opal has a free plan with 3 rules, one sec covers one app at no cost, and Mozy's free plan on Android locks up to 3 apps. The paid plans of these apps are subscriptions."
+      },
+      {
+        "question": "What is the best free app blocker for Android?",
+        "answer": "Start with Digital Wellbeing, which is already in your phone. If you remove its timers, try a blocker that asks for an action. Mozy's free plan on Android locks up to 3 apps until you walk; Mozy Pro, a subscription, locks every app."
+      },
+      {
+        "question": "What is the best free app blocker for iPhone?",
+        "answer": "Start with Screen Time, which is part of the iPhone. Opal has a free plan with 3 rules, and one sec covers one app at no cost. Mozy on iPhone has a 7-day free trial, then needs a Mozy Pro subscription."
+      },
+      {
+        "question": "Is there an app blocker with no subscription?",
+        "answer": "The tools in your phone have no subscription. Some apps sell a one-time purchase: StepGate's listing offers one for more apps, and Opal sells a Lifetime plan. Brick is a device you buy once. Mozy Pro is a subscription, billed monthly or yearly."
+      },
+      {
+        "question": "Is Mozy free?",
+        "answer": "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Apple",
+        "title": "Set Screen Time schedules and time allowances on iPhone",
+        "publisher": "iPhone User Guide.",
+        "accessedAt": "14 December 2026",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios"
+      },
+      {
+        "author": "Google",
+        "title": "Manage how you spend time on your Android phone with Digital Wellbeing",
+        "publisher": "Android Help.",
+        "accessedAt": "3 October 2026",
+        "url": "https://support.google.com/android/answer/9346420?hl=en"
+      },
+      {
+        "author": "Opal OS Corporation",
+        "title": "Opal Pricing: Free and Opal PRO Plans",
+        "publisher": "opal.so.",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "one sec | screen time + focus",
+        "title": "one sec | screen time + focus on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "WalkPass: Walk to Unlock",
+        "title": "WalkPass: Walk to Unlock on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "StepGate: Walk to Unlock Apps",
+        "title": "StepGate: Walk to Unlock Apps on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Freedom: Screen Time Control",
+        "title": "Freedom: Screen Time Control on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      }
+    ]
+  },
+  {
+    "id": "is-opal-free",
+    "slug": "is-opal-free",
+    "domain": "mozy.mcrudra.com",
+    "subdomain": "mozy",
+    "fullUrl": "https://mozy.mcrudra.com/blog/is-opal-free",
+    "status": "published",
+    "priority": 1,
+    "pillarType": "comparison",
+    "relatedApp": {
+      "name": "Mozy",
+      "url": "https://mozy.mcrudra.com",
+      "downloadUrl": "https://mozy.mcrudra.com/get"
+    },
+    "seo": {
+      "titleTag": "Is Opal Free? Opal's Price, Free Plan and Cheaper Alternatives",
+      "h1": "Is Opal free? The price, the free plan, and cheaper alternatives",
+      "metaDescription": "Opal has a free plan with 3 rules. Opal PRO costs $99.99 a year or $19.99 a month. See what each plan includes and 5 alternatives that cost less.",
+      "canonicalUrl": "https://mozy.mcrudra.com/blog/is-opal-free",
+      "ogTitle": "Is Opal Free? Opal's Price, Free Plan and Cheaper Alternatives",
+      "ogDescription": "Opal has a free plan with 3 rules. Opal PRO costs $99.99 a year or $19.99 a month. See what each plan includes and 5 alternatives that cost less.",
+      "ogImage": "https://mozy.mcrudra.com/assets/og-banner.jpg",
+      "twitterCard": "summary_large_image",
+      "primaryKeyword": "is opal free",
+      "secondaryKeywords": [
+        "opal app cost",
+        "is opal app free",
+        "opal alternative",
+        "apps like opal but cheaper",
+        "apps like opal for android"
+      ],
+      "intent": "commercial",
+      "funnelStage": "BOFU",
+      "articleType": "comparison",
+      "readTime": "5 min read"
+    },
+    "gso": {
+      "targetAIQueries": [
+        "is opal app free",
+        "how much does opal cost",
+        "opal alternative",
+        "apps like opal but cheaper",
+        "apps like opal for android"
+      ],
+      "queryEvidence": "Google and App Store autocomplete, collected 2026-12-14; see plans/search-intent-map.md"
+    },
+    "editorial": {
+      "updatedAt": "2026-12-14",
+      "reviewedBy": "Mahesh Chambhare, who makes Mozy. Facts about other apps come from their store listings"
+    },
+    "content": {
+      "answer": "Yes, Opal has a free plan. It works on iPhone, Android and Mac and includes 3 rules. Opal PRO costs $99.99 a year or $19.99 a month and adds Hard Mode, unlimited rules and score history (opal.so, checked 14 December 2026). If you want to pay less, the alternatives below start at $0.",
+      "sections": [
+        {
+          "type": "section",
+          "label": "What Opal costs",
+          "anchor": "price",
+          "paragraphs": [
+            "These are the plans on Opal's pricing page on 14 December 2026. Prices are in US dollars and can change."
+          ],
+          "items": [
+            {
+              "plan": "Opal Free",
+              "price": "$0",
+              "whatYouGet": "3 rules, app blocking and today's Opal Score, on iPhone, Android and Mac. No card needed."
+            },
+            {
+              "plan": "Opal PRO, yearly",
+              "price": "$99.99 a year (about $8.33 a month)",
+              "whatYouGet": "Hard Mode, unlimited rules, advanced timers, score history. Starts with a free week."
+            },
+            {
+              "plan": "Opal PRO, monthly",
+              "price": "$19.99 a month",
+              "whatYouGet": "The same PRO features, billed each month."
+            },
+            {
+              "plan": "Opal PRO, Lifetime",
+              "price": "One payment (see Opal's page)",
+              "whatYouGet": "The PRO features with no renewal."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "What the free plan leaves out",
+          "anchor": "free-plan",
+          "paragraphs": [
+            "The main thing behind the paywall is Hard Mode. Opal describes it as \"No way out. You can't turn Opal off.\" Without it, you can end a block when the urge comes. If that is how your limits fail, the free plan may not be enough for you.",
+            "Opal also offers students up to 50% off PRO, and a 30-day money-back guarantee when you buy on the web."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Cheaper alternatives to Opal",
+          "anchor": "alternatives",
+          "paragraphs": [
+            "The facts come from each maker's site or store listing (US, checked 14 December 2026). We make Mozy and did not test the other apps."
+          ],
+          "items": [
+            {
+              "alternative": "Screen Time / Digital Wellbeing",
+              "price": "$0, part of the phone",
+              "howItBlocks": "Schedules and daily timers",
+              "goodFor": "A first try"
+            },
+            {
+              "alternative": "**Mozy**",
+              "price": "Android: free plan for up to 3 apps. iPhone: $4.99 a month or $29.99 a year after a 7-day free trial",
+              "howItBlocks": "Apps lock until you walk: 100 steps = 3 minutes",
+              "goodFor": "People who dismiss timers and want to move more"
+            },
+            {
+              "alternative": "one sec",
+              "price": "One app at no cost; one sec pro for more",
+              "howItBlocks": "A pause before the app opens",
+              "goodFor": "Opening apps by reflex"
+            },
+            {
+              "alternative": "Freedom",
+              "price": "$39.99 a year after a 7-day free trial",
+              "howItBlocks": "Sessions across phone, tablet and computer",
+              "goodFor": "Blocking on a computer too"
+            },
+            {
+              "alternative": "Brick",
+              "price": "$59.00 once, for the device",
+              "howItBlocks": "Apps stay blocked until you tap the phone on the device",
+              "goodFor": "A hard wall with no subscription"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Opal or Mozy?",
+          "anchor": "mozy",
+          "paragraphs": [
+            "Opal and Mozy solve the problem in different ways. Opal blocks apps by rule and by schedule, and Hard Mode keeps the block closed. Mozy has no schedule to plan: the apps you pick are locked, and you open them with steps."
+          ],
+          "steps": [
+            "Pick the apps you want to use less, such as Instagram, TikTok or YouTube.",
+            "Walk. Every 100 steps earns 3 minutes on those apps.",
+            "Spend the minutes.",
+            "When the minutes run out, the apps lock. Walk to unlock them again."
+          ]
+        },
+        {
+          "type": "section",
+          "paragraphs": [
+            "On price, a year of Mozy Pro on iPhone is $29.99, and a year of Opal PRO is $99.99. On strictness, Opal's Hard Mode is harder to get around: Mozy has a 10-minute bypass for urgent use. Choose by the way your limits fail, not by price alone.",
+            "Mozy is free to download, and Mozy Pro starts with a 7-day free trial. On Android, the free plan locks up to 3 apps. On iPhone, the features need a Mozy Pro subscription after the trial: $4.99 a month or $29.99 a year in the US. [See the price page](/pricing)."
+          ]
+        },
+        {
+          "type": "section",
+          "label": "Related guides",
+          "anchor": "related",
+          "paragraphs": [
+            "See [free app blockers for iPhone and Android](/blog/free-app-blocker), [Brick alternatives](/blog/brick-alternatives) and [walk to unlock apps](/blog/walk-to-unlock-apps)."
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is the Opal app free?",
+        "answer": "Opal has a free plan with 3 rules on iPhone, Android and Mac. The stricter features, such as Hard Mode, are in Opal PRO, a subscription that costs $99.99 a year or $19.99 a month (checked 14 December 2026)."
+      },
+      {
+        "question": "How much does Opal PRO cost?",
+        "answer": "On 14 December 2026, Opal's pricing page listed $99.99 a year (about $8.33 a month) or $19.99 a month, and a Lifetime plan with one payment. The yearly plan starts with a free week."
+      },
+      {
+        "question": "Is there a cheaper alternative to Opal?",
+        "answer": "Yes. The tools in your phone cost nothing. one sec covers one app at no cost. Mozy's free plan on Android locks up to 3 apps; on iPhone, Mozy Pro is a subscription at $4.99 a month or $29.99 a year after a 7-day free trial. Freedom's listing gives $39.99 a year."
+      },
+      {
+        "question": "Is there an app like Opal for Android?",
+        "answer": "Opal has an Android app with a free plan. Mozy also works on Android 8.0 or later, with a different method: the apps you pick stay locked until you walk, and every 100 steps earns 3 minutes."
+      },
+      {
+        "question": "Is Opal worth it?",
+        "answer": "It depends on how your limits fail. If you need a block that you cannot switch off and you like schedules, Hard Mode is the reason to pay. If you want to scroll less and walk more, a walk-to-unlock app costs less and adds steps to your day."
+      }
+    ],
+    "schema": {
+      "article": {
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14"
+      }
+    },
+    "internalLinks": {
+      "appPage": "https://mozy.mcrudra.com"
+    },
+    "citations": [
+      {
+        "author": "Opal OS Corporation",
+        "title": "Opal Pricing: Free and Opal PRO Plans",
+        "publisher": "opal.so.",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Opal: Screen Time Control",
+        "title": "Opal: Screen Time Control on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "one sec | screen time + focus",
+        "title": "one sec | screen time + focus on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Freedom: Screen Time Control",
+        "title": "Freedom: Screen Time Control on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Brick LLC",
+        "title": "Brick: product page and questions",
+        "publisher": "getbrick.com.",
+        "accessedAt": "14 December 2026"
+      },
+      {
+        "author": "Mozy: Walk to Earn Screen Time",
+        "title": "Mozy: Walk to Earn Screen Time on the App Store",
+        "publisher": "App Store listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://apps.apple.com/us/app/id6792097497"
+      },
+      {
+        "author": "Mozy: Walk Off Doomscrolling",
+        "title": "Mozy: Walk Off Doomscrolling on Google Play",
+        "publisher": "Google Play listing (US).",
+        "accessedAt": "14 December 2026",
+        "url": "https://play.google.com/store/apps/details?id=com.moxstudio.mozy"
+      }
+    ]
+  },
+  {
     "id": "step-blocker-app-android",
     "slug": "step-blocker-app-android",
     "domain": "mozy.mcrudra.com",
@@ -1227,7 +1979,7 @@
               "kind": "Time limit",
               "howItStopsTheScroll": "The app closes after your daily time.",
               "examples": "Screen Time on iPhone, Digital Wellbeing on Android",
-              "theWeakPoint": "On iPhone you can tap Ignore Limit. On Android you can delete the timer."
+              "theWeakPoint": "You set the limit, so you can also change it or remove it."
             },
             {
               "kind": "Pause",
@@ -1350,10 +2102,10 @@
       },
       {
         "author": "Apple",
-        "title": "Set schedules with Screen Time on iPhone",
+        "title": "Set Screen Time schedules and time allowances on iPhone",
         "publisher": "iPhone User Guide",
         "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios",
-        "accessedAt": "3 October 2026"
+        "accessedAt": "14 December 2026"
       },
       {
         "author": "Google",

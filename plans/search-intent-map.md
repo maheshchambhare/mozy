@@ -32,6 +32,32 @@ Autocomplete shows that people search a query. It does not show how many people.
 - **Mozy is not in the first 30 Google Play results** for "walk to unlock apps", "steps for screen time app blocker" or "earn screen time walking". The Play title does not contain "walk to unlock".
 - **YouTube has no suggestions** for "walk to unlock apps" or "walk to earn screen time". Few videos exist for these queries.
 
+## Demand and competition (Google Trends, 14 December 2026)
+
+Google Trends gives relative interest, not search counts. The index below is the 12-month US average, with "opal app" = 100. We read the first results for each keyword to judge the competition.
+
+| Keyword | Index | Who ranks now | Fit with Mozy | Decision |
+|---|---|---|---|---|
+| app blocker | 222 | Store listings, vendor blogs, Zapier | Medium: a head term | Later: needs links first |
+| best app blocker | 45 | Many vendor blogs, parental control sites | Medium | Later |
+| how to lock apps on iphone | 42 | Apple, MacRumors, large tech sites | Low: the intent is privacy locks | Do not write |
+| how to block apps on iphone | 39 | Apple and large tech sites | Medium | Later |
+| free app blocker | 38 | Store listings, download sites | Good: Android free plan | **Live** `/blog/free-app-blocker` |
+| one sec app | 34 | The brand itself | Low: people want that app | `/blog/one-sec-alternatives` next |
+| instagram blocker | 33 | Browser extensions, store listings | Medium: Mozy locks the whole app | Later |
+| app blocker iphone / android | 31 / 29 | Store listings, vendor blogs | Good | Covered by the free and Android pages; a best-of page later |
+| brick alternative | 30 | Small vendor blogs, one large site (BGR) | Good: a physical action with no device | **Live** `/blog/brick-alternatives` |
+| how to block youtube shorts | 26 | How-to sites | Low: Mozy locks the whole app | Later |
+| screen time ignore limit | 18 | Apple forum threads | Good | Hold (see group 5) |
+| is opal free | 17 | Store listings, small blogs | Good: price comparison | **Live** `/blog/is-opal-free` |
+| earn screen time | 10 | Kids' chore apps and ours | Good | Live |
+| opal alternative | 7 | Small blogs | Good | Covered by `/blog/is-opal-free` |
+| walk to unlock apps, touch grass app, strict app blocker, doomscroll blocker | below 1 | Store listings only | Exact fit | Live: easy to rank, small demand |
+
+Removed from the list because the words mean something else: "how to block tiktok" and "how to block instagram" (people block a person), "brick app" (several products), "walk to unlock" (a Pokemon GO phrase), "screen time app" (too broad).
+
+**What this means.** The exact category terms have almost no search demand yet. They are easy to rank for, and AI search needs them, but they will not bring many visits alone. The demand is in "app blocker" terms and in competitor names. The pages with the best mix of demand, buyer intent and weak results are the Brick, free and Opal pages.
+
 ## Intent groups and pages
 
 Status: **live** = published on 14 December 2026. **next** = write next. **later** = write after the next group.
@@ -51,16 +77,16 @@ Status: **live** = published on 14 December 2026. **next** = write next. **later
 |---|---|---|---|
 | An app against doomscrolling | app to stop doomscrolling; best app to stop doomscrolling; doomscroll blocker; anti doomscrolling app; app to stop scrolling; app to stop scrolling iphone | `/blog/app-to-stop-doomscrolling` | live |
 | A blocker that is hard to switch off | app blocker that actually works; app blocker no bypass; app blocker that you can't turn off; strict app blocker; strict app blocker android; strict app blocker iphone | `/blog/strict-app-blocker` | next |
-| A free blocker | app blocker free; app blocker free iphone; best app blocker for android free; app blocker no subscription | `/blog/free-app-blocker` | next |
+| A free blocker | app blocker free; app blocker free iphone; best app blocker for android free; app blocker no subscription | `/blog/free-app-blocker` | live |
 | Best blocker for a phone | best app blocker for iphone; best app blocker for android; best app blocker for productivity; app blocker for studying | `/blog/best-app-blocker-iphone`, `/blog/best-app-blocker-android` | later |
 
 ### Group 3: alternatives (the buyer knows a competitor)
 
 | Intent | Real queries | Page | Status |
 |---|---|---|---|
-| Opal | apps like opal; apps like opal but free; apps like opal but cheaper; apps like opal for android; opal alternative; is opal app free; is opal app worth it | `/blog/opal-alternatives` | next |
+| Opal | apps like opal; apps like opal but free; apps like opal but cheaper; apps like opal for android; opal alternative; is opal app free; is opal app worth it | `/blog/is-opal-free` | live |
 | one sec | one sec alternative; one sec alternative android; apps like one sec but free; one sec app cost | `/blog/one-sec-alternatives` | next |
-| Brick | brick app alternative; brick app alternative free; brick app alternative for android; app blocker like brick | `/blog/brick-alternatives` | later |
+| Brick | brick app alternative; brick app alternative free; brick app alternative for android; app blocker like brick | `/blog/brick-alternatives` | live |
 | ScreenZen | screenzen alternative; screenzen vs opal; screenzen vs one sec; screenzen vs brick | `/blog/screenzen-alternatives` | later |
 | Steppin | apps like steppin; steppin app review; steppin app android | `/blog/mozy-vs-steppin` | next |
 
@@ -79,7 +105,7 @@ Mozy locks whole apps. It does not lock only Reels or only Shorts. Each page in 
 
 | Intent | Real queries | Page | Status |
 |---|---|---|---|
-| Ignore Limit | screen time allowing ignore limit; get around screen time app limit; screen time app limit not working; digital wellbeing remove app timer | `/blog/screen-time-ignore-limit` | later |
+| Ignore Limit | screen time allowing ignore limit; get around screen time app limit; screen time app limit not working; digital wellbeing remove app timer | `/blog/screen-time-ignore-limit` | hold: Apple's current guide describes schedules and time allowances, not "Ignore Limit". Check the screens on a current iPhone first. |
 
 ### Group 6: the brand
 
